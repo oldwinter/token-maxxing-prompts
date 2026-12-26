@@ -128,6 +128,12 @@ Meta prompt 往往会指向某个具体的 repo，而下面这些就是它最常
 | # | Prompt | 出处 | 你将获得 |
 |---|--------|------|----------|
 | 37 | [专业级视觉与交互作品深度打磨](zh-CN/prompts/37-professional-grade-iterative-polish.md)（[EN](prompts/37-professional-grade-iterative-polish.md)） | 出处不详 | 对照真实参考反复渲染打磨、经独立 subagent 挑刺评审并附带终版核查报告的专业级视觉或交互作品 |
+| 38 | [将所有 Agent 历史记录至少保留 6 个月](zh-CN/prompts/38-preserve-agent-history.md)（[EN](prompts/38-preserve-agent-history.md)） | [@theo](https://x.com/theo/status/2136193754206015597) | 覆盖所有机器上全部编码 Agent 配置的 6 个月以上历史留存设置，为后续审计与 Eval 打好地基 |
+| 39 | [审计算力与资源瓶颈（COMPUTE WINS）](zh-CN/prompts/39-audit-compute-bottlenecks.md)（[EN](prompts/39-audit-compute-bottlenecks.md)） | [@theo](https://x.com/theo/status/2136193755938222190) | 按收益与风险排序的 `COMPUTE WINS` PRs，消除 CPU/RAM/算力瓶颈以支持更多 Agent 并行 |
+| 40 | [10 倍性能优化狩猎（10WH）](zh-CN/prompts/40-10x-win-hunt.md)（[EN](prompts/40-10x-win-hunt.md)） | [@theo](https://x.com/theo/status/2136193758953976207)（受 [@tobi](https://x.com/tobi) 启发） | 通过独立 Opus 会话监督与 1–2 小时巡检循环，在独立 worktree 中实测交付的 `10WH` 性能优化 PRs |
+| 41 | [将历史失败记录转化为 Claude Code Evals](zh-CN/prompts/41-history-into-evals.md)（[EN](prompts/41-history-into-evals.md)） | [@theo](https://x.com/theo/status/2136193760891724100) | 复现跨设备高频失败案例的本地 Claude Code 评测集，以及持续迭代提分后的提示词、Skills 与工具 |
+| 42 | [深度代码库垃圾代码审计（SLOP AUDIT）](zh-CN/prompts/42-slop-audit.md)（[EN](prompts/42-slop-audit.md)） | [@theo](https://x.com/theo/status/2136193762397438207) | 只读全量扫描并经反方 Agent 辩护去重后的垃圾代码分类报告、可删行数、风险评估与顺带发现的真实 Bug |
+| 43 | [批量清理无用 PR 与 Issue](zh-CN/prompts/43-clean-up-prs-and-issues.md)（[EN](prompts/43-clean-up-prs-and-issues.md)） | [@theo](https://x.com/theo/status/2136193765660610755) | 30 并发 Agent 全量审查、7 天维护者保护期、抽样审批后再批量关闭，并附带优先处理清单 |
 
 ## 大型与无人值守运行规则
 

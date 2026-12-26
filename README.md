@@ -149,6 +149,12 @@ For Claude only:
 | # | Prompt | Source | What you get back |
 |---|--------|--------|-------------------|
 | 37 | [Professional-grade iterative polish](prompts/37-professional-grade-iterative-polish.md) | Source: unknown | A visual or interactive piece iterated against references, critiqued by a fresh subagent, and delivered with a verified final render |
+| 38 | [Preserve agent history for at least 6 months](prompts/38-preserve-agent-history.md) | [@theo](https://x.com/theo/status/2136193754206015597) | All coding agent configs across your machines updated to retain ≥6 months of session history |
+| 39 | [Audit compute bottlenecks (COMPUTE WINS)](prompts/39-audit-compute-bottlenecks.md) | [@theo](https://x.com/theo/status/2136193755938222190) | Ranked `COMPUTE WINS` PRs removing CPU/RAM/compute bottlenecks so more agents run in parallel |
+| 40 | [10x Win Hunt (10WH)](prompts/40-10x-win-hunt.md) | [@theo](https://x.com/theo/status/2136193758953976207) (inspired by [@tobi](https://x.com/tobi)) | Measured runtime performance PRs (`10WH`) built in dedicated worktrees via a supervised Opus hunting loop |
+| 41 | [Turn agent failure history into evals](prompts/41-history-into-evals.md) | [@theo](https://x.com/theo/status/2136193760891724100) | A local Claude Code eval reproducing fleet-wide recurring failures, plus iterated prompts, skills, and tools |
+| 42 | [Deep codebase slop audit (SLOP AUDIT)](prompts/42-slop-audit.md) | [@theo](https://x.com/theo/status/2136193762397438207) | A read-only, adversarially vetted, deduplicated report of LLM-generated slop, removable line counts, risks, and real bugs |
+| 43 | [Clean up stale PRs and issues](prompts/43-clean-up-prs-and-issues.md) | [@theo](https://x.com/theo/status/2136193765660610755) | A 30-agent full backlog sweep with a 7-day maintainer guard, sample-based human approval, bulk closing, and priority list |
 
 ## Rules for big and unattended runs
 
