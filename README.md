@@ -1,3 +1,6 @@
+> 🌐 **Language**: **English** | [简体中文 (README.zh-CN.md)](README.zh-CN.md)  
+> 📦 Mirror of [ravsau/token-maxxing-prompts](https://github.com/ravsau/token-maxxing-prompts) with a companion Simplified Chinese edition.
+
 # Token Maxxing: the prompt to run before your AI usage resets
 
 You pay a flat monthly fee for Codex, ChatGPT, Claude Code, Claude, Gemini or Cursor.
@@ -140,6 +143,12 @@ For Claude only:
 | # | Prompt | What you get back |
 |---|--------|-------------------|
 | 27 | [Audit your agent harness](prompts/27-claude-harness-audit.md) | Workarounds built for older Claude models, with a proposed diff |
+
+## Additional Prompts (This Repo)
+
+| # | Prompt | Source | What you get back |
+|---|--------|--------|-------------------|
+| 37 | [Professional-grade iterative polish](prompts/37-professional-grade-iterative-polish.md) | Source: unknown | A visual or interactive piece iterated against references, critiqued by a fresh subagent, and delivered with a verified final render |
 
 ## Rules for big and unattended runs
 

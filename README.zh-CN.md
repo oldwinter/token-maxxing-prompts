@@ -1,0 +1,178 @@
+> 🌐 **语言 / Language**: [English (README.md)](README.md) | **简体中文**  
+> 📦 完整同步自上游 [ravsau/token-maxxing-prompts](https://github.com/ravsau/token-maxxing-prompts)，保留英文原文并配套提供简体中文版（专有名词与工程术语沿用英文）。
+
+# Token Maxxing：在 AI 使用额度重置前运行的 Prompt
+
+你按月为 Codex、ChatGPT、Claude Code、Claude、Gemini 或 Cursor 支付固定订阅费。
+未用完的 tokens 不会结转到下个周期。一旦额度重置，剩余容量就会直接清零。
+
+**这个 repo 的核心就是一条 prompt。** 把它粘贴到保存着你上下文的工具里，它就会告诉你：在即将清零的 tokens 过期之前，最值得投入构建什么。
+
+如果你使用 Claude Code 或 Codex，可以[在 Maven 上填写邮箱注册](https://maven.com/cloudyeti/o/38f52c?utm_source=github&utm_content=token-maxxing-prompts)，免费获取一条约 5 分钟即可为你的 repo 配置打分（满分 100）的 prompt，以及一份 5 页的薄弱环节修复 PDF 指南。
+
+## TokenMaxxing Meta Prompt
+
+```
+我在使用额度重置前还剩大量 AI tokens，希望把它们花在高杠杆工作上，而不是白白浪费。
+
+基于你对我的了解——我近期的工作、项目、笔记、文件、日志和目标——给我列出 10-15 项真正能从大量 tokens 和大 context window 中受益的实质性任务。
+
+请重点沿着这些方向思考：
+  - 挖掘老旧或未完成的项目，找出有价值的想法或资产
+  - 分析过往工作或内容，发现规律、机会以及值得重启的事项
+  - 在优化之前，先评估现有工作流或“生产流水线”是否真的产出了好结果
+  - 审计我定期运行的系统、agents、自动化流程和机制；找出损坏、重复或产出无人使用的环节
+  - 将零散的笔记和日志整合为可复用的知识、决策记录或单一事实来源（source-of-truth）文档
+  - 找出反复出现的错误、瓶颈，以及我一直在重复踩坑重学的东西
+  - 对重要项目或计划进行压力测试
+  - 把重复性的手动工作改造成自动化系统
+  - 找出我当前所有工作中的矛盾点或被忽视的机会
+  - 接手某个半成品，完成将其推进到接近交付所需的重活
+
+不要给我泛泛的效率建议或漫无目的的头脑风暴。优先选择那些需要你大量阅读、大规模对比、深度综合分析，并能给我留下可复用或可执行成果的工作。
+
+针对每个想法，简要说明你会实际执行什么操作，以及我会拿到什么产出物。
+
+优先排序那些能把我已有资产转化为更高杠杆的想法。
+```
+
+如果简短版返回的想法过于肤浅，请使用[完整版](zh-CN/prompts/00-token-maxxing-meta-prompt.md)（[EN](prompts/00-token-maxxing-meta-prompt.md)）。
+
+## 如何运行
+
+1. 在保存你历史记录的工具中运行这条 prompt：ChatGPT 网页版、Claude 网页版，或位于你项目目录中的本地 agent。在没有任何上下文的新对话里运行，只会得到泛泛的结果。
+2. 把筛出来的想法交给本机上的编程 agent（Codex CLI、Claude Code、Cowork），在额度重置前把它们做出来。
+
+## 调高设置
+
+Prompt 决定做什么，下面这些设置决定 agent 在上面投入多少算力与深度。
+
+| 目标 | Claude Code | Codex |
+|---|---|---|
+| 更深度思考 | `/effort xhigh` 或 `/effort max` | `/model` → **More reasoning…** |
+| 将大任务拆给多个 agents | `/effort ultracode` | 在同一菜单中选择 **Ultra** |
+| 运行更多 subagents | 在 prompt 中加上“并行使用至少 10 个 subagents” | 相同 |
+| 使用更强模型 | `/model opus` | `/model` → `gpt-6.3-astra` |
+| 单次重置周期内跑更多任务 | 大模型做规划，Sonnet subagents 执行具体工作 | 大模型做规划，Luna subagents 执行具体工作 |
+
+[完整指南](zh-CN/guides/turn-it-up.md)（[EN](guides/turn-it-up.md)）详细说明了每项设置的开启、检查与关闭方式，以及哪些设置会产生额外费用。
+
+## 核心原则
+
+只把剩余 tokens 花在能留下**持久产出物（durable artifact）**的工作上：在额度重置之后，它依然以 commit、文档、明确决策或可复用资产的形式存在。
+
+永远优先 **Outcome Maxxing**，而非单纯的 Token Maxxing。花 50 万 tokens 重新设计五个网站只是 Token Maxxing；把这 50 万 tokens 投入到一套经过验证、能够持续优化五十个网站的方法上，才是 Outcome Maxxing。
+
+## 开箱即用的 Prompts
+
+Meta prompt 往往会指向某个具体的 repo，而下面这些就是它最常给出的任务。第 1–11、22–24 和 27–36 号 prompt 均附有公开方法出处或实际运行者案例，并注明了证据边界。第 12、15 和 16 号来自某次 AI 助手的回答，尚未在本 repo 中实测；欢迎提交包含真实来源或实测结果的 PR。过于小众或与其他条目重叠的 prompt 已归入 [zh-CN/archive/](zh-CN/archive/)（原文见 [archive/](archive/)），因此编号会有跳跃。
+
+### X 平台收藏数最高
+
+原帖收藏数（bookmarks）超过 1,000 的 prompts，按收藏数从高到低排列。每个页面均附有原帖链接与作者信息。数据采集于 2026 年 12 月 23 日。
+
+| 收藏数 | # | Prompt | 发布者 | 你将获得 |
+|---:|---|--------|--------|----------|
+| 40,402 | 28 | [敢于“异想天开”](zh-CN/prompts/28-be-delusional.md)（[EN](prompts/28-be-delusional.md)） | [@poteto](https://x.com/poteto/status/2126754224843473374) | 超出你原本预期规模的大幅改进，并附带验证证据 |
+| 25,673* | 29 | [同一个问题绝不纠正第二次](zh-CN/prompts/29-corrections-into-rules.md)（[EN](prompts/29-corrections-into-rules.md)） | [@trq212](https://x.com/trq212/status/2061907337154367865) | 从你反复给出的纠正中提炼出的持久化规则 |
+| 22,612 | 11 | [找出隐式 State Machine](zh-CN/prompts/11-implicit-state-machines.md)（[EN](prompts/11-implicit-state-machines.md)） | [@Voxyz_ai](https://x.com/Voxyz_ai/status/2119444845890617507)，源自 [@steveruizok](https://x.com/steveruizok/status/2116552016218710389) | 隐藏生命周期图谱 + 由此引发的潜在 bug 清单 |
+| 7,895 | 6 | [将历史记录提炼为可复用 Skill](zh-CN/prompts/06-mine-into-skill.md)（[EN](prompts/06-mine-into-skill.md)） | [@reach_vb](https://x.com/reach_vb/status/2058538305872949490) | 最小可用的 skill / CLI / subagent |
+| 7,610 | 31 | [上线前安全检查](zh-CN/prompts/31-pre-launch-security-check.md)（[EN](prompts/31-pre-launch-security-check.md)） | [@suraj_sharma14](https://x.com/suraj_sharma14/status/2131313038560989213) | 常见安全漏洞报告，精确到文件、行号与修复方案 |
+| 7,561 | 30 | [先做减法，直接删除](zh-CN/prompts/30-delete-first.md)（[EN](prompts/30-delete-first.md)） | [@Voxyz_ai](https://x.com/Voxyz_ai/status/2124548469540974596) | 更精简的代码库 + 待你拍板的存疑项清单 |
+| 2,900* | 32 | [找出 Agent 都在等什么](zh-CN/prompts/32-agent-wait-audit.md)（[EN](prompts/32-agent-wait-audit.md)） | [@theo](https://x.com/theo/status/2136193757372686745) | 耗费在慢命令、轮询和系统休眠上的小时数 + 实测加速修复 |
+| 1,805 | 4 | [代码考古](zh-CN/prompts/04-code-archaeology.md)（[EN](prompts/04-code-archaeology.md)） | [@emanueledpt](https://x.com/emanueledpt/status/2111457244311347691) | 模块图谱 + 有据可查的清理候选清单 |
+
+\* 统计口径为整篇文章或整个帖子串（thread），该 prompt 是其中示例之一。第 32 号数据为约数，采集于 2026 年 12 月 24 日。
+
+### 其他 Prompts
+
+| # | Prompt | 你将获得 |
+|---|--------|----------|
+| 1 | [并行只读 Repo 审计](zh-CN/prompts/01-parallel-repo-audit.md)（[EN](prompts/01-parallel-repo-audit.md)） | 由多位专项评审员汇总去重后的按严重度排序 bug / 风险报告 |
+| 2 | [修复单一明确范围的 Bug 类型](zh-CN/prompts/02-fix-bug-category.md)（[EN](prompts/02-fix-bug-category.md)） | 一份附带完成标准（definition of done）与验证结果的干净 PR |
+| 3 | [测试债清理](zh-CN/prompts/03-test-debt.md)（[EN](prompts/03-test-debt.md)） | 补齐缺失的关键测试，并隔离 flaky tests |
+| 5 | [从真实代码逆向生成 ADR](zh-CN/prompts/05-adrs-from-code.md)（[EN](prompts/05-adrs-from-code.md)） | 附带具体文件与 commit 引用的架构决策记录 |
+| 7 | [Repo 维护清扫](zh-CN/prompts/07-repo-maintenance.md)（[EN](prompts/07-repo-maintenance.md)） | 分类整理后的 issues / PRs 清单 + 接下来最具价值的 5 项行动 |
+| 8 | [大型遗留代码 Refactor](zh-CN/prompts/08-large-refactor.md)（[EN](prompts/08-large-refactor.md)） | 先出分阶段计划，再按步验证执行，每步一个独立 commit |
+| 9 | [性能提速（Benchmark 优化循环）](zh-CN/prompts/09-benchmark-optimization-loop.md)（[EN](prompts/09-benchmark-optimization-loop.md)） | 经实测验证的速度提升 + 每个候选方案的完整实验账本 |
+| 10 | [基于 Mutation Testing 的测试加固](zh-CN/prompts/10-mutation-test-hardening.md)（[EN](prompts/10-mutation-test-hardening.md)） | 经证实可捕获特定类型 bug 的强化测试 |
+| 33 | [让你的 CI 更快、更省钱](zh-CN/prompts/33-faster-ci.md)（[EN](prompts/33-faster-ci.md)） | 按收益和风险排序的 PRs，附带各步骤优化前后耗时对比 |
+| 34 | [删除从不捕获问题的无用测试](zh-CN/prompts/34-delete-useless-tests.md)（[EN](prompts/34-delete-useless-tests.md)） | 更精简、更快的测试套件，每项删除均附有充分理由 |
+| 35 | [削减开销与用户等待时间](zh-CN/prompts/35-cut-costs-and-waits.md)（[EN](prompts/35-cut-costs-and-waits.md)） | 经第二个 agent 质疑后仍站得住脚的优化方案与小型 PRs |
+| 36 | [将历史 Bug 转化为 CI 检查](zh-CN/prompts/36-ci-checks-from-past-bugs.md)（[EN](prompts/36-ci-checks-from-past-bugs.md)） | 在历史修复前一个 commit 上复现通过的 CI 防护检查 |
+
+面向你的网站与 agents：
+
+| # | Prompt | 你将获得 |
+|---|--------|----------|
+| 12 | [UI 设计淘汰赛](zh-CN/prompts/12-ui-design-tournament.md)（[EN](prompts/12-ui-design-tournament.md)） | 对 8–12 个页面方案打分，将最佳创意融合为一个 PR |
+| 15 | [为你的 Agent 构建 Eval Harness](zh-CN/prompts/15-agent-eval-harness.md)（[EN](prompts/15-agent-eval-harness.md)） | 每类任务能通过评估的最便宜模型与配置组合 |
+| 16 | [客户旅程测试](zh-CN/prompts/16-customer-journey-testing.md)（[EN](prompts/16-customer-journey-testing.md)） | 多 persona 实测发现的体验卡点 + 修复 PR |
+
+面向你的订阅方案本身，源自用户对自己用量的实测分析：
+
+| # | Prompt | 你将获得 |
+|---|--------|----------|
+| 22 | [用量复盘：是什么吃掉了你的额度](zh-CN/prompts/22-usage-autopsy.md)（[EN](prompts/22-usage-autopsy.md)） | 消耗最高的 20 个会话、各自原因及可重复运行的分析脚本 |
+| 23 | [按 API 费率核算你的月度用量](zh-CN/prompts/23-api-price-receipt.md)（[EN](prompts/23-api-price-receipt.md)） | 按模型和项目统计的等效 API 费用，与实际交付成果并列对比 |
+| 24 | [夜间问题研究队列](zh-CN/prompts/24-overnight-question-queue.md)（[EN](prompts/24-overnight-question-queue.md)） | 清晨即可查看的 10 份调研报告，每份都可继续追问恢复对话 |
+
+仅限 Claude：
+
+| # | Prompt | 你将获得 |
+|---|--------|----------|
+| 27 | [审计你的 Agent Harness（仅限 Claude）](zh-CN/prompts/27-claude-harness-audit.md)（[EN](prompts/27-claude-harness-audit.md)） | 排查为旧版 Claude 模型编写的过时变通逻辑，并附带建议 diff |
+
+## 本仓额外收录 Prompts
+
+| # | Prompt | 出处 | 你将获得 |
+|---|--------|------|----------|
+| 37 | [专业级视觉与交互作品深度打磨](zh-CN/prompts/37-professional-grade-iterative-polish.md)（[EN](prompts/37-professional-grade-iterative-polish.md)） | 出处不详 | 对照真实参考反复渲染打磨、经独立 subagent 挑刺评审并附带终版核查报告的专业级视觉或交互作品 |
+
+## 大型与无人值守运行规则
+
+- **先写计划。** 大多数订阅方案都有滚动约 5 小时的 rolling cap 以及每周限额，限额可能会在任务中途打断运行。先写好 `PLAN.md`，就能断点续跑，而不必推倒重来。
+- **使用 worktree 或独立 branch。** 无人值守的改动绝不要直接落到你的主工作区。
+- **使用工具 allowlist。** 将任务权限限制在读取、编辑和测试范围内，就能避免误删文件。
+- **只提 PR，不自动合并。** 人工 review 才是关键所在。
+- **阶段之间运行测试**，一旦失败立即停止。
+- **善用更小的 subagents。** 把脏活累活（搜索、逐文件编辑、初筛 review）交给关闭了 fast mode 的小模型去跑；大模型只用于制定计划、验证发现和输出最终报告。
+- **给每个 subagent 分配互不重叠的子任务。** 同一个问题上超过约 6 个 subagents 后，它们大部分都在做重复劳动。
+
+关于夜间无人值守运行的延伸阅读：
+[操作手册](https://trystandby.com/guides/run-claude-code-overnight) ·
+[常见故障与修复](https://medium.com/@evekhm/running-claude-code-autonomously-overnight-what-breaks-and-how-to-fix-it-3bee3bd958b5) ·
+[一夜产出 60 个 PR](https://www.developersdigest.tech/blog/12-tools-in-one-night-with-claude-code) ·
+[spec-queue 运行器](https://github.com/igdutra/claude-overnight)
+
+## 归档 Prompts (`zh-CN/archive/`)
+
+以下 9 个 prompts 对应上游 `archive/` 目录（因场景偏小众或与其他条目重叠而被上游归档），此处一并完整保留并提供简体中文版：
+
+| # | Prompt | 说明 |
+|---|--------|------|
+| 13 | [营收漏斗排查](zh-CN/archive/13-revenue-leak-investigation.md)（[EN](archive/13-revenue-leak-investigation.md)） | 排查现有流量未能转化为营收的流失点，并修复最严重的漏斗缺口 |
+| 14 | [打造同品类单项最优产品](zh-CN/archive/14-best-in-class-challenge.md)（[EN](archive/14-best-in-class-challenge.md)） | 选定一个具体维度，让产品在该维度上做到同品类绝对领先 |
+| 17 | [GTM 市场拓展研究](zh-CN/archive/17-gtm-research.md)（[EN](archive/17-gtm-research.md)） | 以做工程的严谨程度系统研究目标买家、获客渠道与潜在客户名单 |
+| 18 | [历史视频库优化](zh-CN/archive/18-video-back-catalog.md)（[EN](archive/18-video-back-catalog.md)） | 挖掘值得翻红的常青旧视频，并制定有数据支撑的优化实验 |
+| 19 | [项目组合投资委员会](zh-CN/archive/19-portfolio-investment-committee.md)（[EN](archive/19-portfolio-investment-committee.md)） | 像手握 100 万美元的投资委员会一样审视并裁决你的每个项目 |
+| 20 | [改进“改进项目的机器”](zh-CN/archive/20-improve-the-machine.md)（[EN](archive/20-improve-the-machine.md)） | 把 tokens 投入到能让后续所有运行都更高效的跨项目复利系统上 |
+| 21 | [将历史 Agent 会话转化为 Evals](zh-CN/archive/21-agent-trace-evals.md)（[EN](archive/21-agent-trace-evals.md)） | 将本地历史 agent 日志转化为私密评估集，验证配置改动是否真能消除旧错 |
+| 25 | [重置日“神谕”清单](zh-CN/archive/25-reset-day-oracle.md)（[EN](archive/25-reset-day-oracle.md)） | 把最难但非紧急的重大问题留到每周额度刚重置时，用最高思考深度集中攻克 |
+| 26 | [仅在额度富余时运行后台任务](zh-CN/archive/26-quota-gated-background-runs.md)（[EN](archive/26-quota-gated-background-runs.md)） | 搭建受额度门控的后台调度器，仅消耗原本会过期浪费的富余容量 |
+
+## 参与贡献
+
+跑出了值得大家借鉴的好任务？欢迎在 `prompts/` 下新增文件提交 PR，或者开一个 issue 附上你的 prompt、使用的工具以及实测前后的对比数据表。提交的任务必须能够留下持久产出物（durable artifact）。
+
+## 来源
+
+- r/codex — [额度重置前可以做什么的点子](https://www.reddit.com/r/codex/comments/1up0622/)
+- r/codex — [大家都是怎么用掉重置前额度的](https://www.reddit.com/r/codex/comments/1uh20ru/)
+
+视频演示即将上线 [CloudYeti](https://www.youtube.com/@CloudYeti)。
+配套文章：[cloudyeti.io/blog](https://cloudyeti.io/blog)。
+
+## License
+
+MIT — 详见 [LICENSE](LICENSE)。
