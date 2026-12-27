@@ -32,6 +32,7 @@
 - 大多数时候你确实达不到那个夸张的倍数，但真正值钱的是 agent 因此敢于尝试的变革幅度。
 - 如果 agent 过早收手，给它发这句：“这些都是不错的收益，但还不是那个真正的大突破，继续深挖。”（源自 [Theo](https://x.com/theo/status/2136193758953976207)，他将这个思路归功于 [@tobi](https://x.com/tobi)）。不过务必保留停止规则，因为大突破有时确实不存在。
 - 如果你需要为每次性能优化保留完整实验账本，请配合使用 [Prompt 9](09-benchmark-optimization-loop.md)。
+- 想看 Lauren Tan（`@poteto`）完整 22 条实战提示词及其官方开源 [`pstack`](https://github.com/cursor/plugins/tree/main/pstack) 技能映射，可直接继续阅读 [Prompt 64（宏大目标四连）](64-poteto-ambitious-targets-quartet.md) 至 [Prompt 69](69-poteto-inverted-guardrail-pyramid-and-anti-slop.md)。
 
 **出处**
 

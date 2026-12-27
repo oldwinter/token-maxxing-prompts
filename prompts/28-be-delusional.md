@@ -37,6 +37,10 @@ you did not reach 100x, show me what is in the way.
   not exist.
 - For speed work with a full log of every attempt, use
   [prompt 9](09-benchmark-optimization-loop.md).
+- For Lauren Tan's (`@poteto`) full 22-prompt collection mapped directly to her official
+  open-source [`pstack`](https://github.com/cursor/plugins/tree/main/pstack) skills, start
+  with [prompt 64 (Poteto ambitious targets quartet)](64-poteto-ambitious-targets-quartet.md)
+  through [prompt 69](69-poteto-inverted-guardrail-pyramid-and-anti-slop.md).
 
 **Origin**
 
