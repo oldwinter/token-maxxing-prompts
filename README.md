@@ -1,13 +1,23 @@
 > 🌐 **Language**: **English** | [简体中文 (README.zh-CN.md)](README.zh-CN.md)  
-> 📦 Mirror of [ravsau/token-maxxing-prompts](https://github.com/ravsau/token-maxxing-prompts) with a companion Simplified Chinese edition.
+> 📦 Based on [ravsau/token-maxxing-prompts](https://github.com/ravsau/token-maxxing-prompts), with [additional prompts](#additional-prompts-this-repo) and a Simplified Chinese edition.
 
 # Token Maxxing: the prompt to run before your AI usage resets
+
+**[Browse by task](INDEX.md)** ·
+[Planning](INDEX.md#planning-选题与规划) ·
+[Code review](INDEX.md#code-review-代码审查与维护) ·
+[Refactoring](INDEX.md#refactoring-重构与迁移) ·
+[Tests and CI](INDEX.md#tests-and-ci-测试与-ci) ·
+[Performance and cost](INDEX.md#performance-and-cost-性能与成本) ·
+[Product and design](INDEX.md#product-and-design-产品与设计) ·
+[Agent workflows](INDEX.md#agent-workflows-agent-工作流) ·
+[Archive](INDEX.md#archive-归档)
 
 You pay a flat monthly fee for Codex, ChatGPT, Claude Code, Claude, Gemini or Cursor.
 The tokens don't roll over. When a reset lands, the leftover capacity is gone.
 
-**This repo is one prompt.** Paste it into the tool that holds your context, and it
-tells you what is worth building with the tokens you are about to lose.
+**Need ideas?** Paste the [meta prompt](#the-tokenmaxxing-meta-prompt) into the tool
+that holds your context. It suggests what to build with the tokens you are about to lose.
 
 If you use Claude Code or Codex, [sign up on Maven with your email](https://maven.com/cloudyeti/o/38f52c?utm_source=github&utm_content=token-maxxing-prompts) to get a free prompt that scores your repo's setup out of 100 in about 5 minutes, plus a 5-page PDF kit for fixing the weak spots.
 
@@ -206,6 +216,10 @@ Further reading on overnight runs:
 
 Ran it and got a job worth stealing? Open a PR with a new file under `prompts/`, or an
 issue with the prompt, the tool, and a before-and-after table of what you measured. The job must leave a durable artifact.
+
+When adding a prompt or syncing upstream, check for number conflicts in both `prompts/`
+and `archive/`. Preserve published numbers and paths. Mirror the English path under
+`zh-CN/`, update both READMEs and link both editions in one row of the [task index](INDEX.md).
 
 ## Sources
 
