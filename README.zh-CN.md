@@ -1,12 +1,22 @@
 > 🌐 **语言 / Language**: [English (README.md)](README.md) | **简体中文**  
-> 📦 完整同步自上游 [ravsau/token-maxxing-prompts](https://github.com/ravsau/token-maxxing-prompts)，保留英文原文并配套提供简体中文版（专有名词与工程术语沿用英文）。
+> 📦 基于上游 [ravsau/token-maxxing-prompts](https://github.com/ravsau/token-maxxing-prompts)，包含[本仓额外收录的 Prompts](#本仓额外收录-prompts)，并配套提供简体中文版（专有名词与工程术语沿用英文）。
 
 # Token Maxxing：在 AI 使用额度重置前运行的 Prompt
+
+**[双语任务索引](INDEX.md)** ·
+[选题与规划](INDEX.md#planning-选题与规划) ·
+[代码审查与维护](INDEX.md#code-review-代码审查与维护) ·
+[重构与迁移](INDEX.md#refactoring-重构与迁移) ·
+[测试与 CI](INDEX.md#tests-and-ci-测试与-ci) ·
+[性能与成本](INDEX.md#performance-and-cost-性能与成本) ·
+[产品与设计](INDEX.md#product-and-design-产品与设计) ·
+[Agent 工作流](INDEX.md#agent-workflows-agent-工作流) ·
+[归档](INDEX.md#archive-归档)
 
 你按月为 Codex、ChatGPT、Claude Code、Claude、Gemini 或 Cursor 支付固定订阅费。
 未用完的 tokens 不会结转到下个周期。一旦额度重置，剩余容量就会直接清零。
 
-**这个 repo 的核心就是一条 prompt。** 把它粘贴到保存着你上下文的工具里，它就会告诉你：在即将清零的 tokens 过期之前，最值得投入构建什么。
+**还没想好做什么？** 把 [Meta Prompt](#tokenmaxxing-meta-prompt) 粘贴到保存着你上下文的工具里，让它帮你挑出额度重置前最值得做的事。
 
 如果你使用 Claude Code 或 Codex，可以[在 Maven 上填写邮箱注册](https://maven.com/cloudyeti/o/38f52c?utm_source=github&utm_content=token-maxxing-prompts)，免费获取一条约 5 分钟即可为你的 repo 配置打分（满分 100）的 prompt，以及一份 5 页的薄弱环节修复 PDF 指南。
 
@@ -196,6 +206,8 @@ Meta prompt 往往会指向某个具体的 repo，而下面这些就是它最常
 ## 参与贡献
 
 跑出了值得大家借鉴的好任务？欢迎在 `prompts/` 下新增文件提交 PR，或者开一个 issue 附上你的 prompt、使用的工具以及实测前后的对比数据表。提交的任务必须能够留下持久产出物（durable artifact）。
+
+新增条目或同步上游时，先检查编号是否与 `prompts/` 和 `archive/` 中的条目冲突，保留已发布的编号和路径。中文版在 `zh-CN/` 下沿用相同的目录和文件名。同步更新两份 README，并将两个版本的链接放在[任务索引](INDEX.md)的同一行。
 
 ## 来源
 
