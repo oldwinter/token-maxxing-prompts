@@ -129,7 +129,7 @@
 
 - 建议配合卡兹克开源的 [`leader`](https://github.com/KKKKhazix/khazix-skills) Skill（Goal + Harness 框架，通过 7 个关键问题界定长程 `/goal` 的目标、边界与验收标准）一起使用，适合夜间或大额度窗口持续跑完。
 - **Deletion Test（删除测试）**与**单轮完整闭环约束**是整条 Prompt 的核心护栏，能有效防止自治重构落入“只加了一层漂亮的新封装，旧实现照旧留着”的假重构陷阱。
-- 本仓关联条目：[Prompt 8（大型遗留代码 Refactor）](08-large-refactor.md)、[Prompt 30（先做减法，直接删除）](30-delete-first.md)、[Prompt 42（深度代码库垃圾代码审计）](42-slop-audit.md)。
+- 本仓关联条目：[Prompt 8（大型遗留代码 Refactor）](08-large-refactor.md)、[Prompt 30（先做减法，直接删除）](30-delete-first.md)、[Prompt 42（深度代码库 Slop 审计）](42-slop-audit.md)。
 
 **出处**
 

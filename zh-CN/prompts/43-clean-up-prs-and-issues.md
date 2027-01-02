@@ -2,7 +2,7 @@
 
 # 43. 批量清理无用 PR 与 Issue
 
-> 出处：[X 上的 @theo](https://x.com/theo/status/2136193765660610755)，出自其 [prompts 帖子串](https://x.com/theo/status/2136193752117252340)（2026 年 12 月 25 日，本仓额外收录）。
+> 出处：[X 上的 @theo](https://x.com/theo/status/2136193765660610755)，出自其 [prompts 帖子串](https://x.com/theo/status/2136193752117252340)（2026 年 12 月 24 日，本仓额外收录）。
 
 以约 30 个并发 Agent 全量审查仓库中每一条未关闭的 PR 和 Issue，跳过最近 7 天有维护者互动的条目；关闭前先提交总数、20 个边界样例与 3 条关闭留言示例供人工审批，批准后再次复核最新动态再批量关闭，并附上最值得优先处理的待办清单。
 
@@ -30,6 +30,6 @@
 
 **出处**
 
-- [X 上的 @theo](https://x.com/theo/status/2136193765660610755)（2026 年 12 月 25 日）——引言：*“Clean up useless PRs and issues:”*（[原帖串](https://x.com/theo/status/2136193752117252340)）。
+- [X 上的 @theo](https://x.com/theo/status/2136193765660610755)（2026 年 12 月 24 日）——引言：*“Clean up useless PRs and issues:”*（[原帖串](https://x.com/theo/status/2136193752117252340)）。
 - 完整保留自 Theo 帖子串的独立 Prompt（本仓额外收录）。
 - 局限性：尚未在本 repo 中实测验证，欢迎提交 PR 分享你的实测结果。

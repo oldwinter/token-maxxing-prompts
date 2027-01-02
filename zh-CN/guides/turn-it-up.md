@@ -48,7 +48,7 @@ Prompt 决定做什么，下面这些设置决定 agent 在上面投入多少算
 
 | | Claude Code | Codex |
 |---|---|---|
-| 默认并发上限 | 默认 64（内存 ≤ 4 GB 的机器为 32） | 由 Codex 自动选择默认值 |
+| 同时并发数 | 默认 64（内存 ≤ 4 GB 的机器为 32） | 由 Codex 自动选择默认值 |
 | 调高并发上限 | `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS=100 claude` | 在 `~/.codex/config.toml` 的 `[agents]` 下设置：`max_concurrent_threads_per_session = 8` |
 | 查看运行中的 subagents | `/tasks` | `/subagents` |
 

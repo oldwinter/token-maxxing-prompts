@@ -2,7 +2,7 @@
 
 # 41. Turn agent failure history into evals
 
-> Source: [@theo on X](https://x.com/theo/status/2136193760891724100), from his [thread of prompts](https://x.com/theo/status/2136193752117252340) (Dec 25, 2026).
+> Source: [@theo on X](https://x.com/theo/status/2136193760891724100), from his [thread of prompts](https://x.com/theo/status/2136193752117252340) (Dec 24, 2026).
 
 Mine recurring failure cases from agent history across your entire fleet, build an editable local test environment that faithfully reproduces them, and hill-climb your system prompts, skills, tools, `CLAUDE.md`, and `AGENTS.md` directly via Claude Code subscription tokens before reset.
 
@@ -24,6 +24,6 @@ Make sure you actually use Claude Code directly in this eval because I want to t
 
 **Origin**
 
-- [@theo on X](https://x.com/theo/status/2136193760891724100), Dec 25, 2026 — lead-in: *"Turn your history into evals:"* ([thread](https://x.com/theo/status/2136193752117252340)).
+- [@theo on X](https://x.com/theo/status/2136193760891724100), Dec 24, 2026 — lead-in: *"Turn your history into evals:"* ([thread](https://x.com/theo/status/2136193752117252340)).
 - Verbatim prompt from Theo's thread (added in this repo; [Prompt 15](15-agent-eval-harness.md) previously only borrowed the failure-reproduction rule).
 - Limit: not yet run and measured by this repo. Open a PR with your result.

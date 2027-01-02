@@ -44,7 +44,7 @@ Those three selection laws look simple, but they are disproportionately effectiv
 ### 16. Large migration: verifiable small steps + preserve even existing bugs
 
 - **Direct `pstack` skills**: [`principle-sequence-verifiable-units`](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-sequence-verifiable-units) · [`figure-it-out`](https://github.com/cursor/plugins/tree/main/pstack/skills/figure-it-out)
-- **Related repo prompt**: [Prompt #8 (`Large legacy refactor`)](08-large-refactor.md) · [Prompt #60 (`Loop-driven checklist refactors`)](60-loop-driven-checklist-debt-cleanup.md)
+- **Related repo prompts**: [Prompt #8 (`Large legacy refactor`)](08-large-refactor.md) · [Prompt #60 (`Loop-driven checklist refactors`)](60-loop-driven-checklist-debt-cleanup.md)
 
 ```
 Break this large migration into a sequence of small, independent changes where every single step can be verified on its own. Attach UI or behavioral regression checks to every step. One strict non-negotiable rule: after migration, observable behavior must be 100% identical to before—even preserving pre-existing bugs verbatim. Never opportunistically "fix" business logic during a migration.
@@ -57,7 +57,7 @@ Preserving old bugs during a migration is a hard-won rule from engineers who hav
 ### Bonus B: Git & docs archaeology — never guess why legacy code exists
 
 - **Direct `pstack` skills**: [`why`](https://github.com/cursor/plugins/tree/main/pstack/skills/why) (`/why`) · [`how`](https://github.com/cursor/plugins/tree/main/pstack/skills/how) (`/how`)
-- **Related repo prompt**: [Prompt #4 (`Code archaeology`)](04-code-archaeology.md) · [Prompt #5 (`ADRs from real code`)](05-adrs-from-code.md)
+- **Related repo prompts**: [Prompt #4 (`Code archaeology`)](04-code-archaeology.md) · [Prompt #5 (`ADRs from real code`)](05-adrs-from-code.md)
 
 When touching baffling legacy code, stop the AI from staring at source lines and inventing folklore about the original author's intent:
 

@@ -21,5 +21,5 @@
 **出处**
 
 - [X 上的 Thariq (@trq212)](https://x.com/trq212/status/2136923689232855137)（2026 年 12 月 26 日 · 82.8 万浏览 · 16,849 点赞 · 22,858 收藏）。
-- 完整保留原作者两句话原版 Prompt。
+- 对应原作者两句话原版 Prompt 完整直译（英文原文见 [English Original](../../prompts/54-anti-slop-taste-decision-log.md)）。
 - 局限性：开销极低；但如果是持续数小时的超长会话，建议让 Agent 将这份决策清单追加写入临时 Markdown 文件，避免 Context Window 压缩时丢失前期决策记录。

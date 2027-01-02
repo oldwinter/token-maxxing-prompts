@@ -7,7 +7,7 @@
 **直接复制粘贴：**
 
 ```
-在这个 repo 中修复某一明确边界内的 bug 类型：<例如：所有未处理的 promise rejections / 所有 API 响应缺失的空值检查 / 所有错误的 HTTP 错误状态码>。
+在这个 repo 中修复某一明确边界内的 bug 类型：<例如：所有未处理的 promise rejections / 所有 API 响应缺失的空值检查 / 所有不正确的 HTTP 错误状态码>。
 
 规则：
   - 只处理这一类问题，不要 refactor 无关代码。

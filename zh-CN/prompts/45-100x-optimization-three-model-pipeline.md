@@ -36,7 +36,7 @@
 
 - 与 [Prompt 28（敢于“异想天开”）](28-be-delusional.md) 形成直接承接关系：#28 给出“把目标拉到 100 倍”的思路，#45 则通过三模型分工解决了“过度脑暴导致拍脑袋改坏代码”的落地难题。
 - 第一阶段明确限定“暂时不要修改代码”，确保在证伪过滤之前不会引入无效或高风险改动。
-- 如需单模型基准测试循环或双层监督狩猎，可对比参考 [Prompt 9（性能提速 Benchmark 循环）](09-benchmark-optimization-loop.md) 与 [Prompt 40（10 倍性能优化狩猎 10WH）](40-10x-win-hunt.md)。
+- 如需单模型 benchmark 循环或双层监督狩猎，可对比参考 [Prompt 9（性能提速 Benchmark 循环）](09-benchmark-optimization-loop.md) 与 [Prompt 40（10 倍性能优化狩猎 10WH）](40-10x-win-hunt.md)。
 
 **出处**
 

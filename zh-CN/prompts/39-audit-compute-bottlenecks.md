@@ -2,7 +2,7 @@
 
 # 39. 审计算力与资源瓶颈（COMPUTE WINS）
 
-> 出处：[X 上的 @theo](https://x.com/theo/status/2136193755938222190)，出自其 [prompts 帖子串](https://x.com/theo/status/2136193752117252340)（2026 年 12 月 25 日，本仓额外收录）。
+> 出处：[X 上的 @theo](https://x.com/theo/status/2136193755938222190)，出自其 [prompts 帖子串](https://x.com/theo/status/2136193752117252340)（2026 年 12 月 24 日，本仓额外收录）。
 
 从项目历史会话记录中挖掘受限于 CPU、内存与可用算力的卡点，优化代码库与本地工作流的资源消耗，并按收益和风险排序提交 PR，让同一台机器能够并行跑更多 Agent。
 
@@ -20,6 +20,6 @@
 
 **出处**
 
-- [X 上的 @theo](https://x.com/theo/status/2136193755938222190)（2026 年 12 月 25 日）——引言：*“Do this one first, it will help your agents do more in parallel:”*（[原帖串](https://x.com/theo/status/2136193752117252340)）。
+- [X 上的 @theo](https://x.com/theo/status/2136193755938222190)（2026 年 12 月 24 日）——引言：*“Do this one first, it will help your agents do more in parallel:”*（[原帖串](https://x.com/theo/status/2136193752117252340)）。
 - 完整保留自 Theo 帖子串的独立 Prompt（本仓额外收录）。
 - 局限性：尚未在本 repo 中实测验证，欢迎提交 PR 分享你的实测结果。

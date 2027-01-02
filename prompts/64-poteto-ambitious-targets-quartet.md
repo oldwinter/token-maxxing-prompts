@@ -16,7 +16,7 @@ The antidote is to break the politeness habit and set targets that sound deliber
 ### 1. 100x performance rewrite (when performance lags and you want a ground-up redesign)
 
 - **Related `pstack` skills**: [`benchmark-checklist`](https://github.com/cursor/plugins/tree/main/pstack/skills/benchmark-checklist) · [`principle-redesign-from-first-principles`](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-redesign-from-first-principles)
-- **Related repo prompt**: [Prompt #28 (`Be delusional`)](28-be-delusional.md) · [Prompt #9 (`Benchmark optimization loop`)](09-benchmark-optimization-loop.md) · [Prompt #45 (`100x optimization three-model pipeline`)](45-100x-optimization-three-model-pipeline.md)
+- **Related repo prompts**: [Prompt #28 (`Be delusional`)](28-be-delusional.md) · [Prompt #9 (`Benchmark optimization loop`)](09-benchmark-optimization-loop.md) · [Prompt #45 (`100x optimization three-model pipeline`)](45-100x-optimization-three-model-pipeline.md)
 
 ```
 Make this logic 100x faster. Do not settle for minor micro-optimizations around the edges—find an order-of-magnitude speedup by rethinking the data structures, computation path, or overall architecture.
@@ -29,7 +29,7 @@ If you politely ask the agent to *"optimize this a bit,"* it will tweak two line
 ### 2. Delete half the code without breaking anything (when a mature codebase is bloated)
 
 - **Related `pstack` skills**: [`principle-subtract-before-you-add`](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-subtract-before-you-add) · [`principle-laziness-protocol`](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-laziness-protocol)
-- **Related repo prompt**: [Prompt #30 (`Delete first`)](30-delete-first.md) · [Prompt #44 (`Architecture de-entropy`)](44-architecture-de-entropy-goal.md)
+- **Related repo prompts**: [Prompt #30 (`Delete first`)](30-delete-first.md) · [Prompt #44 (`Architecture de-entropy`)](44-architecture-de-entropy-goal.md)
 
 ```
 Delete half the code without breaking any existing functionality. Identify all dead logic, duplicate wrappers, and unnecessary abstractions; subtract first and lay out a concrete cleanup plan.
@@ -42,7 +42,7 @@ Coding agents have a strong additive bias and rarely volunteer to delete code. F
 ### 3. Turn every past bug into property / fuzz stress tests (to build a regression safety net)
 
 - **Related `pstack` skills**: [`correct`](https://github.com/cursor/plugins/tree/main/pstack/skills/correct) · [`tdd`](https://github.com/cursor/plugins/tree/main/pstack/skills/tdd)
-- **Related repo prompt**: [Prompt #36 (`Past bugs into CI checks`)](36-ci-checks-from-past-bugs.md) · [Prompt #52 (`Brownfield bug guardrails hill-climb`)](52-brownfield-bug-guardrails-hillclimb.md)
+- **Related repo prompts**: [Prompt #36 (`Past bugs into CI checks`)](36-ci-checks-from-past-bugs.md) · [Prompt #52 (`Brownfield bug guardrails hill-climb`)](52-brownfield-bug-guardrails-hillclimb.md)
 
 ```
 Audit every historical bug we have fixed in this repo and turn each one into a property-based or fuzz stress test: encode the non-negotiable invariants that must always hold, and let the test runner generate thousands of extreme and randomized inputs to hammer the code so the same class of bug can never recur.

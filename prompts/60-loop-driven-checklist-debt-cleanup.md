@@ -24,7 +24,7 @@ Stop hand-prompting coding agents one turn at a time—design durable **loops** 
 
 ### 2. Debt-Tracker & Un-Slop Discovery Prompt ([@steipete](https://x.com/steipete/status/2063697162748260627) Pattern)
 
-Run this once to build the persistent tracker (`docs/refactor/debt-tracker.md` / `checklist.md`), then drive it with `/loop` above:
+Run this once to build the persistent tracker (`docs/refactor/checklist.md` or `checklist.md`), then drive it with `/loop` above:
 
 ```
 Read the codebase thoroughly first—do not edit any code yet. Now that you read the code, what can we improve?

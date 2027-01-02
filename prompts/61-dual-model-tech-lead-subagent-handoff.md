@@ -10,7 +10,7 @@ A three-part daily orchestration workflow for burning reset quotas smoothly with
 
 ### 1. Dual-Model Planning & Cross-Fill
 
-Ask **Fable 5.2** and **GPT-6.3 Astra** independently to draft implementation plans for the same requirement. Pick the stronger plan, add your own review comments, then feed the second model's plan into it to fill gaps:
+Ask **Fable 5.2** and **GPT-6.3 Astra** independently to draft implementation plans for the same requirement. Pick the stronger plan, add your own review comments, then feed the second model's plan into it to fill gaps (reusable template based on `@dotey`'s workflow):
 
 ```
 Here is my review feedback on your plan, plus an independent alternative plan drafted by another model. Cross-check both plans to fill any gaps, catch missed edge cases, reconcile trade-offs, and produce one unified final implementation plan.
@@ -51,5 +51,5 @@ Write a Handoff document for the task currently on your plate so I can hand it o
 
 - [宝玉 (@dotey) on X](https://x.com/dotey/status/2132331712168210781), Dec 14, 2026 — 54K views, 224 bookmarks.
 - [宝玉 (@dotey) on X](https://x.com/dotey/status/2108072320317145306), Oct 8, 2026 — 45K views, 195 bookmarks.
-- All verbatim Chinese prompts preserved word for word in the [Simplified Chinese edition](../zh-CN/prompts/61-dual-model-tech-lead-subagent-handoff.md).
+- Verbatim Chinese prompts in Sections 2–3 (plus matching Section 1 cross-fill template) are preserved in the [Simplified Chinese edition](../zh-CN/prompts/61-dual-model-tech-lead-subagent-handoff.md).
 - Limit: `/autocompact 300k` and 1M context settings depend on your Claude Code version and plan tier; adjust thresholds if your workspace hits compaction earlier.

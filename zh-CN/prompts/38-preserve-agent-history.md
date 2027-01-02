@@ -2,7 +2,7 @@
 
 # 38. 将所有 Agent 历史记录至少保留 6 个月
 
-> 出处：[X 上的 @theo](https://x.com/theo/status/2136193754206015597)，出自其 [prompts 帖子串](https://x.com/theo/status/2136193752117252340)（2026 年 12 月 25 日，本仓额外收录）。
+> 出处：[X 上的 @theo](https://x.com/theo/status/2136193754206015597)，出自其 [prompts 帖子串](https://x.com/theo/status/2136193752117252340)（2026 年 12 月 24 日，本仓额外收录）。
 
 盘点并统一调整你所有机器上各类编码 Agent 的配置，确保会话历史至少保留 6 个月。这是一个很轻量、但能为后续所有日志审计与 Eval 提效铺平道路的基础动作。
 
@@ -20,6 +20,6 @@
 
 **出处**
 
-- [X 上的 @theo](https://x.com/theo/status/2136193754206015597)（2026 年 12 月 25 日）——引言：*“This one is light, but it's an easy W that helps the others in the future:”*（[原帖串](https://x.com/theo/status/2136193752117252340)）。
+- [X 上的 @theo](https://x.com/theo/status/2136193754206015597)（2026 年 12 月 24 日）——引言：*“This one is light, but it's an easy W that helps the others in the future:”*（[原帖串](https://x.com/theo/status/2136193752117252340)）。
 - 完整保留自 Theo 帖子串的独立 Prompt（本仓额外收录；此前仅在 [Prompt 22](22-usage-autopsy.md) 与 [Prompt 32](32-agent-wait-audit.md) 的说明中被一笔带过）。
 - 局限性：尚未在本 repo 中实测验证，欢迎提交 PR 分享你的实测结果。

@@ -4,7 +4,7 @@
 
 Each number identifies a file, which may contain several prompts. To switch languages, open the other link in the same row.
 
-每个编号对应一个文件，里面可能有多条提示词。要切换语言，打开同一行的另一个链接即可。
+每个编号对应一个文件，里面可能有多条 Prompt。要切换语言，打开同一行的另一个链接即可。
 
 [Planning 选题与规划](#planning-选题与规划) ·
 [Code review 代码审查与维护](#code-review-代码审查与维护) ·
@@ -12,7 +12,7 @@ Each number identifies a file, which may contain several prompts. To switch lang
 [Tests and CI 测试与 CI](#tests-and-ci-测试与-ci) ·
 [Performance and cost 性能与成本](#performance-and-cost-性能与成本) ·
 [Product and design 产品与设计](#product-and-design-产品与设计) ·
-[Agent workflows 智能体工作流](#agent-workflows-agent-工作流) ·
+[Agent workflows Agent 工作流](#agent-workflows-agent-工作流) ·
 [Archive 归档](#archive-归档)
 
 ## Planning (选题与规划)
@@ -36,12 +36,13 @@ Each number identifies a file, which may contain several prompts. To switch lang
 | 04 | [Trace code history and find cleanup candidates](prompts/04-code-archaeology.md) | [追溯代码历史，找出可清理的模块](zh-CN/prompts/04-code-archaeology.md) |
 | 05 | [Write decision records from code and commits](prompts/05-adrs-from-code.md) | [从代码和提交记录还原架构决策](zh-CN/prompts/05-adrs-from-code.md) |
 | 07 | [Triage issues and pull requests](prompts/07-repo-maintenance.md) | [给 Issue 和 PR 排优先级](zh-CN/prompts/07-repo-maintenance.md) |
-| 11 | [Map hidden state machines](prompts/11-implicit-state-machines.md) | [梳理隐式状态机](zh-CN/prompts/11-implicit-state-machines.md) |
+| 11 | [Map hidden state machines](prompts/11-implicit-state-machines.md) | [梳理隐式 State Machine](zh-CN/prompts/11-implicit-state-machines.md) |
 | 31 | [Check security before launch](prompts/31-pre-launch-security-check.md) | [上线前检查安全性](zh-CN/prompts/31-pre-launch-security-check.md) |
-| 42 | [Identify low-quality AI-generated code](prompts/42-slop-audit.md) | [排查 AI 生成的冗余和低质量代码](zh-CN/prompts/42-slop-audit.md) |
+| 42 | [Identify low-quality AI-generated code](prompts/42-slop-audit.md) | [排查 AI 生成的冗余与 Slop 代码](zh-CN/prompts/42-slop-audit.md) |
 | 43 | [Clean up stale PRs and issues](prompts/43-clean-up-prs-and-issues.md) | [清理长期搁置的 PR 和 Issue](zh-CN/prompts/43-clean-up-prs-and-issues.md) |
-| 46 | [Question assumptions and audit code with ten prompts](prompts/46-ten-high-leverage-agent-prompts.md) | [用十条提示词检验假设、审查代码](zh-CN/prompts/46-ten-high-leverage-agent-prompts.md) |
+| 46 | [Question assumptions and audit code with ten prompts](prompts/46-ten-high-leverage-agent-prompts.md) | [用十条 Prompt 检验假设、审查代码](zh-CN/prompts/46-ten-high-leverage-agent-prompts.md) |
 | 68 | [Verify bug fixes and reviews with runtime evidence](prompts/68-poteto-five-tier-proof-ladder-and-attack-premise.md) | [用运行证据验证修复和评审结论](zh-CN/prompts/68-poteto-five-tier-proof-ladder-and-attack-premise.md) |
+| 70 | [Audit and fix bugs in rounds until clean](prompts/70-audit-in-rounds.md) | [分区域多轮审计并修复 Bug 直至收口](zh-CN/prompts/70-audit-in-rounds.md) |
 
 ## Refactoring (重构与迁移)
 
@@ -53,13 +54,14 @@ Each number identifies a file, which may contain several prompts. To switch lang
 | 48 | [Extract a spec and verify a rewrite](prompts/48-multi-model-distill-and-rewrite.md) | [提炼规格，验证重写前后行为一致](zh-CN/prompts/48-multi-model-distill-and-rewrite.md) |
 | 60 | [Resume a refactor from a checklist](prompts/60-loop-driven-checklist-debt-cleanup.md) | [用清单记录重构进度，随时接着做](zh-CN/prompts/60-loop-driven-checklist-debt-cleanup.md) |
 | 67 | [Compare prototypes and plan a migration](prompts/67-poteto-code-as-plan-prototypes-and-safe-migration.md) | [比较原型与架构，规划保真迁移](zh-CN/prompts/67-poteto-code-as-plan-prototypes-and-safe-migration.md) |
+| 73 | [Roll out one upgrade across multiple repos in parallel](prompts/73-multi-repo-upgrade-wave.md) | [用 Swarm 并行跨多个 Repo 推进同一项升级](zh-CN/prompts/73-multi-repo-upgrade-wave.md) |
 
 ## Tests and CI (测试与 CI)
 
 | # | English | 简体中文 |
 |---|---------|----------|
 | 03 | [Fill test gaps and isolate flaky tests](prompts/03-test-debt.md) | [补齐缺失测试，隔离不稳定用例](zh-CN/prompts/03-test-debt.md) |
-| 10 | [Use mutations to check test quality](prompts/10-mutation-test-hardening.md) | [用变异测试检验用例质量](zh-CN/prompts/10-mutation-test-hardening.md) |
+| 10 | [Use mutations to check test quality](prompts/10-mutation-test-hardening.md) | [用 Mutation Testing 检验用例质量](zh-CN/prompts/10-mutation-test-hardening.md) |
 | 15 | [Compare agent setups with an evaluation harness](prompts/15-agent-eval-harness.md) | [搭建评测框架，比较 Agent 配置](zh-CN/prompts/15-agent-eval-harness.md) |
 | 33 | [Reduce CI time and cost](prompts/33-faster-ci.md) | [降低 CI 耗时和费用](zh-CN/prompts/33-faster-ci.md) |
 | 34 | [Remove tests that catch nothing](prompts/34-delete-useless-tests.md) | [删除无法发现问题的测试](zh-CN/prompts/34-delete-useless-tests.md) |
@@ -67,12 +69,15 @@ Each number identifies a file, which may contain several prompts. To switch lang
 | 41 | [Turn recurring agent failures into evals](prompts/41-history-into-evals.md) | [把 Agent 的反复失误转成评测用例](zh-CN/prompts/41-history-into-evals.md) |
 | 52 | [Prevent regressions with types and lint rules](prompts/52-brownfield-bug-guardrails-hillclimb.md) | [用类型和静态检查防止回归](zh-CN/prompts/52-brownfield-bug-guardrails-hillclimb.md) |
 | 56 | [Run automated tests across devices](prompts/56-multi-device-home-agent-test-fleet.md) | [搭建跨设备自动化测试环境](zh-CN/prompts/56-multi-device-home-agent-test-fleet.md) |
+| 71 | [Test whether installed skills improve bug fixes](prompts/71-test-your-skills.md) | [回放历史 Bug 评测已装 Skills 是否有效](zh-CN/prompts/71-test-your-skills.md) |
+| 72 | [Inject tool faults to catch false success claims](prompts/72-break-your-agents-tools.md) | [注入工具故障，排查 Agent 虚报成功](zh-CN/prompts/72-break-your-agents-tools.md) |
+| 74 | [Build a feature in TDD waves with a blind verifier](prompts/74-tdd-wave-swarm.md) | [用 TDD 分波次 Swarm 开发并由盲评 Verifier 验收](zh-CN/prompts/74-tdd-wave-swarm.md) |
 
 ## Performance and cost (性能与成本)
 
 | # | English | 简体中文 |
 |---|---------|----------|
-| 09 | [Measure speedups with a benchmark loop](prompts/09-benchmark-optimization-loop.md) | [用基准测试反复验证提速效果](zh-CN/prompts/09-benchmark-optimization-loop.md) |
+| 09 | [Measure speedups with a benchmark loop](prompts/09-benchmark-optimization-loop.md) | [用 Benchmark 循环反复验证提速效果](zh-CN/prompts/09-benchmark-optimization-loop.md) |
 | 22 | [Find the sessions that used up your quota](prompts/22-usage-autopsy.md) | [找出消耗额度最多的会话](zh-CN/prompts/22-usage-autopsy.md) |
 | 23 | [Price a month of usage at API rates](prompts/23-api-price-receipt.md) | [按 API 费率估算每月用量成本](zh-CN/prompts/23-api-price-receipt.md) |
 | 32 | [Measure where agents spend time waiting](prompts/32-agent-wait-audit.md) | [找出 Agent 花时间等待的环节](zh-CN/prompts/32-agent-wait-audit.md) |
@@ -94,6 +99,7 @@ Each number identifies a file, which may contain several prompts. To switch lang
 | 59 | [Test as different users overnight](prompts/59-overnight-persona-dogfood-loop.md) | [模拟不同用户，连夜试用并改进产品](zh-CN/prompts/59-overnight-persona-dogfood-loop.md) |
 | 62 | [Build a companion app overnight](prompts/62-overnight-continuous-mode-app-build.md) | [通宵构建配套应用](zh-CN/prompts/62-overnight-continuous-mode-app-build.md) |
 | 63 | [Model, rig and animate a 3D scene with sound](prompts/63-multimodal-3d-blender-rigging-physics-audio-pipeline.md) | [制作含绑定、动画与音效的 3D 场景](zh-CN/prompts/63-multimodal-3d-blender-rigging-physics-audio-pipeline.md) |
+| 75 | [Build an end-to-end flow with a live browser verifier](prompts/75-fullstack-build-with-browser-verifier.md) | [并行构建端到端功能并配实时浏览器 Verifier 验收](zh-CN/prompts/75-fullstack-build-with-browser-verifier.md) |
 
 ## Agent workflows (Agent 工作流)
 

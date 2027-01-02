@@ -2,7 +2,7 @@
 
 # 39. Audit compute bottlenecks (COMPUTE WINS)
 
-> Source: [@theo on X](https://x.com/theo/status/2136193755938222190), from his [thread of prompts](https://x.com/theo/status/2136193752117252340) (Dec 25, 2026).
+> Source: [@theo on X](https://x.com/theo/status/2136193755938222190), from his [thread of prompts](https://x.com/theo/status/2136193752117252340) (Dec 24, 2026).
 
 Mine your agent session history for CPU, RAM, and compute availability bottlenecks, optimize the codebase and workflows to use less compute, and open ranked PRs so you can run more agents in parallel.
 
@@ -20,6 +20,6 @@ Audit my history using agents in this codebase and find places where we were bot
 
 **Origin**
 
-- [@theo on X](https://x.com/theo/status/2136193755938222190), Dec 25, 2026 — lead-in: *"Do this one first, it will help your agents do more in parallel:"* ([thread](https://x.com/theo/status/2136193752117252340)).
+- [@theo on X](https://x.com/theo/status/2136193755938222190), Dec 24, 2026 — lead-in: *"Do this one first, it will help your agents do more in parallel:"* ([thread](https://x.com/theo/status/2136193752117252340)).
 - Verbatim prompt from Theo's thread (added in this repo).
 - Limit: not yet run and measured by this repo. Open a PR with your result.
