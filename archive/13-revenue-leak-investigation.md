@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/archive/13-revenue-leak-investigation.md) · [Back to README](../README.md)
+
 # 13. Revenue leak investigation
 
 Find where traffic you already have fails to turn into money, then fix the worst leak.

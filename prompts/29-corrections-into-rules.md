@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/29-corrections-into-rules.md) · [Back to README](../README.md)
+
 # 29. Never correct it twice
 
 > Inspired by: [@trq212 on X](https://x.com/trq212/status/2061907337154367865) (25,673 bookmarks). Counts from Dec 23, 2026.

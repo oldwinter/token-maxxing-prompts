@@ -22,7 +22,7 @@
 
 **实战经验与说明**
 
-- **大型存量代码库的真实预期**：Boris 在 12 月 27 日的补充贴（*"A fun prompt to try on large brownfield codebases"*）中分享了亲测数据：*“Claude 很难真正做到 90%，但在 Claude Code 自己的代码库上跑完一夜，它相当轻松地就达到了 30%–40%。”*把目标定在 90% 能形成强有力的 Backpressure，防止 Agent 写完两条敷衍的 Lint 规则就提前收工。
+- **大型存量代码库的真实预期**：Boris 在 12 月 27 日的补充贴（*"A fun prompt to try on large brownfield codebases"*）中分享了亲测数据：“*Claude 很难真正做到 90%，但在 Claude Code 自己的代码库上跑完一夜，它相当轻松地就达到了 30%–40%。*”把目标定在 90% 能形成强有力的 Backpressure，防止 Agent 写完两条敷衍的 Lint 规则就提前收工。
 - **优先静态类型与 Lint，少写脆弱单测**：结构化静态检查（严格类型系统、自定义 Lint / AST 规则、Schema 校验）在代码重构后依然有效，远比绑定某个历史 Bug 的脆弱单测更耐用。
 - **与 [Prompt 36](36-ci-checks-from-past-bugs.md) 的互补关系**：Prompt 36 在 Boris 这段原文基础上叠加了 6 步严格复现验证流程（含保留最近 10 个 Bug 做盲测集与基线文件），并在一个 297 次 commit 的仓库里做了前后量化对拍；而本条（`#52`）完整保留了 Boris 简洁无束缚的原版 Hill-climb 提示词、Claude Code 仓库过夜实测反馈，以及 Vivian 配套的 3 条高频“大诉求”指令，非常适合直接配置成周期性 Routine。
 

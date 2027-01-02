@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/28-be-delusional.md) · [Back to README](../README.md)
+
 # 28. Be delusional
 
 > Inspired by: [@poteto on X](https://x.com/poteto/status/2126754224843473374) (40,402 bookmarks) and [@mattshumer_ on X](https://x.com/mattshumer_/status/2132208873868292126) (5,147 bookmarks). Counts from Dec 23, 2026.

@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/archive/21-agent-trace-evals.md) · [Back to README](../README.md)
+
 # 21. Turn old agent sessions into evals
 
 Use the history you already have to test whether a change to your agent setup

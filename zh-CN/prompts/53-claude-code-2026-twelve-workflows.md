@@ -17,7 +17,7 @@ Boris Cherny 在 2026 年底系统分享了他当下使用 Claude Code 的真实
    - **反面示例（原话）**：`"audit every unit test in tests/unit/ and run them 5 times to find flaky tests. record results in results.txt. then start a new agent to check each result. then give me the list so I can confirm and tell you which tests to fix."`
    - **正面示例（原话）**：`"fix the root causes for all our flakies. use the data from ci to find flakes. be exhaustive. do it weekly."`
 7. **接入真实工作 MCPs**：每次 Claude 没看到全局、判断跑偏时，反问“它缺了哪份我手里的上下文？”，把 GitHub、Datadog、Slack、BigQuery、Google Docs 等 MCPs 全部接进去。
-8. **把产品、设计与安全原则写进代码库**：在仓库内维护 `docs/PRODUCT.md`、`docs/DESIGN.md`、`docs/SECURITY.md`。其中**威胁模型（Threat Models）**尤其重要——不写清楚安全边界，Claude 会按最坏情况假设，导致过度保守。
+8. **把产品、设计与安全原则写进代码库**：在仓库内维护 `docs/PRODUCT.md`、`docs/DESIGN.md`、`docs/SECURITY.md`。其中 **威胁模型（Threat Models）** 尤其重要——不写清楚安全边界，Claude 会按最坏情况假设，导致过度保守。
 9. **自动化 Code Review、PR Stewarding 与审批**：让 Claude 接管代码审查、修 CI/单测并回应评审意见直至 PR 可合并（Stewarding）以及审批；可在 CI 中自动触发，或在会话里运行 `/code-review medium`（追求便宜快速可用 `low`）。
 10. **用硬性数值目标驱动全方位优化**：结合第 4 条的端到端自检，给 Claude 明确的量化指标让它自主 Profiling 并迭代达标：
     - `"optimize 90th percentile ci time to be <5 mins, and keep tuning it weekly"`（将 90 分位 CI 耗时优化至 5 分钟以内，并每周持续调优）
@@ -27,7 +27,7 @@ Boris Cherny 在 2026 年底系统分享了他当下使用 Claude Code 的真实
 
 **直接复制粘贴（原帖实战 Prompt 与仓库落地模板）：**
 
-### 1. 原帖高频结果导向 Prompt（建议保留英文或按需改写目标）
+## 1. 原帖高频结果导向 Prompt（建议保留英文或按需改写目标）
 
 ```
 修复我们所有 Flaky Tests 的根因。直接利用 CI 历史数据定位不稳定用例，务必排查彻底，并配置为每周自动执行。
@@ -41,7 +41,7 @@ Boris Cherny 在 2026 年底系统分享了他当下使用 Claude Code 的真实
 让我点击蓝色按钮后的页面加载时间降到 500ms 以内，持续迭代并端到端实测，直到稳定达标。
 ```
 
-### 2. 一键落地模板（将工作流 #4、#5、#8 引入当前代码库）
+## 2. 一键落地模板（将工作流 #4、#5、#8 引入当前代码库）
 
 ```
 审计当前代码库，为自主 Claude Code 工作流补齐核心基础设施：

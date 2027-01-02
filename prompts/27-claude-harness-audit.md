@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/27-claude-harness-audit.md) · [Back to README](../README.md)
+
 # 27. Audit your agent harness (Claude only)
 
 > Found through: [@dani_avila7 on X](https://x.com/dani_avila7/status/2128567822985146737) (847 bookmarks). Counts from Dec 23, 2026.

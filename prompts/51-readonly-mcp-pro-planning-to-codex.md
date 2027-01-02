@@ -8,13 +8,13 @@ A legitimate quota-arbitrage workflow between ChatGPT Pro web (`GPT-6 Pro`, whic
 
 **Copy-paste (English translation of both Chinese original steps):**
 
-### Step 1 — Build the Minimal-Privilege Read-Only Production MCP Server
+## Step 1 — Build the Minimal-Privilege Read-Only Production MCP Server
 
 ```
 Add a read-only production business-data MCP Server for <project name> built for ChatGPT, so GPT-6 Pro can safely query real data across all <project name> servers. It must strictly enforce least privilege, read-only access, and full audit logging—it must never impact production performance and must never expose secrets or sensitive data.
 ```
 
-### Step 2 — Handoff After Web Pro Deep Planning (`Add to Codex`)
+## Step 2 — Handoff After Web Pro Deep Planning (`Add to Codex`)
 
 Connect both your read-only Production MCP server and GitHub repository inside ChatGPT Pro web, let `GPT-6 Pro` spend ~40 minutes analyzing live production telemetry + source code to produce an optimization plan, click **"Add to Codex"**, and send:
 

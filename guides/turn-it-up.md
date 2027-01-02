@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/guides/turn-it-up.md) · [Back to README](../README.md)
+
 # Turn the settings up
 
 The prompt decides what gets built. These settings decide how much work the agent puts

@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/archive/26-quota-gated-background-runs.md) · [Back to README](../README.md)
+
 # 26. Run a job only when quota is spare
 
 Let a bounded job use capacity that would expire anyway, without touching the

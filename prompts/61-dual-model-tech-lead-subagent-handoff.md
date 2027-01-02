@@ -8,7 +8,7 @@ A three-part daily orchestration workflow for burning reset quotas smoothly with
 
 **Copy-paste (English translations of the Chinese originals):**
 
-### 1. Dual-Model Planning & Cross-Fill
+## 1. Dual-Model Planning & Cross-Fill
 
 Ask **Fable 5.2** and **GPT-6.3 Astra** independently to draft implementation plans for the same requirement. Pick the stronger plan, add your own review comments, then feed the second model's plan into it to fill gaps:
 
@@ -16,7 +16,7 @@ Ask **Fable 5.2** and **GPT-6.3 Astra** independently to draft implementation pl
 Here is my review feedback on your plan, plus an independent alternative plan drafted by another model. Cross-check both plans to fill any gaps, catch missed edge cases, reconcile trade-offs, and produce one unified final implementation plan.
 ```
 
-### 2. Tech Lead Subagent Delegation (Main Session = Orchestrator & Reviewer)
+## 2. Tech Lead Subagent Delegation (Main Session = Orchestrator & Reviewer)
 
 Enable 1M context and configure `/autocompact 300k` so the Tech Lead session stays sharp across many queued tasks, then start execution with:
 
@@ -26,7 +26,7 @@ Implement the plan in full. Note that your responsibility is orchestration, desi
 
 While subagents execute, keep queuing subsequent tasks to the Tech Lead session so work pipelines continuously without idle waits.
 
-### 3. Cross-Session Continuity & Universal Handoff
+## 3. Cross-Session Continuity & Universal Handoff
 
 - **Codex**: Copy the Session deeplink from the source run and paste it directly into a new Codex session to inherit context.
 - **Claude Code** (pulling context from an existing named session):

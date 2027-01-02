@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/archive/18-video-back-catalog.md) · [Back to README](../README.md)
+
 # 18. Video back-catalog optimization
 
 Find old videos worth reviving and set up experiments with evidence behind them.

@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/35-cut-costs-and-waits.md) · [Back to README](../README.md)
+
 # 35. Cut what costs money or makes users wait
 
 > Inspired by: [@theo on X](https://x.com/theo/status/2136193763924226372), from a [thread of prompts](https://x.com/theo/status/2136193752117252340) with about 2,900 bookmarks. Counts from Dec 24, 2026.

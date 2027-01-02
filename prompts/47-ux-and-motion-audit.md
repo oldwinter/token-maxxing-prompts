@@ -8,7 +8,7 @@ Two end-to-end polish prompts for consumer-grade software quality: the first aud
 
 **Copy-paste (English translation of both Chinese originals):**
 
-### Prompt 1 — Product UX Audit (8 Principles)
+## Prompt 1 — Product UX Audit (8 Principles)
 
 ```
 1. Complexity belongs in our system, never on the user—user experience comes above everything else.
@@ -24,7 +24,7 @@ Audit our entire project against this principle, and bring in Gemini as our prod
 Then fix everything directly, test the product hands-on yourself to verify every change, have GPT review it, and merge and ship once clean.
 ```
 
-### Prompt 2 — Apple-Grade Motion Audit (By State Transitions)
+## Prompt 2 — Apple-Grade Motion Audit (By State Transitions)
 
 ```
 2. Elevate the project's motion design as a whole to Apple's level of delicacy and fluidity. Audit the entire project yourself while bringing in Gemini as our design, copy, and interaction advisor, then implement the improvements directly.

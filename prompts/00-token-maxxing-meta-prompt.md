@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/00-token-maxxing-meta-prompt.md) · [Back to README](../README.md)
+
 # 0. The TokenMaxxing meta prompt (long version)
 
 The short version is in the [README](../README.md). Use this one when the short one

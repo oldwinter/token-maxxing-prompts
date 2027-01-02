@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/archive/14-best-in-class-challenge.md) · [Back to README](../README.md)
+
 # 14. Best-in-class product challenge
 
 Pick one product and make it the best at one specific thing. The goal is a clear

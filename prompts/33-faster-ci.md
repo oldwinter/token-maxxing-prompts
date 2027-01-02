@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/33-faster-ci.md) · [Back to README](../README.md)
+
 # 33. Make your CI faster and cheaper
 
 > Inspired by: [@theo on X](https://x.com/theo/status/2136193768747589704), from a [thread of prompts](https://x.com/theo/status/2136193752117252340) with about 2,900 bookmarks. Counts from Dec 24, 2026.

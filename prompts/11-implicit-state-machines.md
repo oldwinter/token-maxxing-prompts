@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/11-implicit-state-machines.md) · [Back to README](../README.md)
+
 # 11. Find the implicit state machines
 
 > Inspired by: [@steveruizok on X](https://x.com/steveruizok/status/2116552016218710389) (16,014 bookmarks) and [@Voxyz_ai on X](https://x.com/Voxyz_ai/status/2119444845890617507) (22,612 bookmarks). Counts from Dec 23, 2026.

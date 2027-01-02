@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/05-adrs-from-code.md) · [Back to README](../README.md)
+
 # 5. ADRs from real code
 
 The decisions are already in your code. They are just not written down. This job

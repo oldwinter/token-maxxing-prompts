@@ -12,7 +12,7 @@ Each number identifies a file, which may contain several prompts. To switch lang
 [Tests and CI 测试与 CI](#tests-and-ci-测试与-ci) ·
 [Performance and cost 性能与成本](#performance-and-cost-性能与成本) ·
 [Product and design 产品与设计](#product-and-design-产品与设计) ·
-[Agent workflows 智能体工作流](#agent-workflows-agent-工作流) ·
+[Agent workflows Agent 工作流](#agent-workflows-agent-工作流) ·
 [Archive 归档](#archive-归档)
 
 ## Planning (选题与规划)

@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/06-mine-into-skill.md) · [Back to README](../README.md)
+
 # 6. Mine your history into a reusable skill
 
 > Related post: [@reach_vb on X](https://x.com/reach_vb/status/2058538305872949490) (7,895 bookmarks). Counts from Dec 23, 2026.

@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/09-benchmark-optimization-loop.md) · [Back to README](../README.md)
+
 # 9. Make it faster (benchmark loop)
 
 Many measure-change-measure cycles. Each cycle is cheap to check and expensive to

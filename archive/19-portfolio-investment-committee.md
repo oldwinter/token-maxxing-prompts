@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/archive/19-portfolio-investment-committee.md) · [Back to README](../README.md)
+
 # 19. Portfolio investment committee
 
 Judge every project as if you had to decide where to put real money.

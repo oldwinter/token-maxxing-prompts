@@ -212,6 +212,22 @@ Further reading on overnight runs:
 [60 PRs in one night](https://www.developersdigest.tech/blog/12-tools-in-one-night-with-claude-code) ·
 [spec-queue runner](https://github.com/igdutra/claude-overnight)
 
+## Archived Prompts (`archive/`)
+
+The following 9 prompts were archived upstream because they are niche or overlap with other entries; all 9 are preserved here with Simplified Chinese companions:
+
+| # | Prompt | What you get back |
+|---|--------|-------------------|
+| 13 | [Revenue leak investigation](archive/13-revenue-leak-investigation.md) | Where existing traffic fails to turn into revenue, plus a fix for the worst leak |
+| 14 | [Best-in-class product challenge](archive/14-best-in-class-challenge.md) | A clear category-leading win on one specific product dimension |
+| 17 | [Go-to-market research](archive/17-gtm-research.md) | Target buyers, distribution channels, and an engineering-grade prospect list |
+| 18 | [Video back-catalog optimization](archive/18-video-back-catalog.md) | Evergreen old videos worth reviving and evidence-backed optimization experiments |
+| 19 | [Portfolio investment committee](archive/19-portfolio-investment-committee.md) | An investment-committee verdict across every project you run |
+| 20 | [Improve the machine that improves your projects](archive/20-improve-the-machine.md) | Cross-project workflow upgrades that compound across every later run |
+| 21 | [Turn old agent sessions into evals](archive/21-agent-trace-evals.md) | A private eval suite from local agent history that checks whether setup changes prevent past mistakes |
+| 25 | [Reset-day oracle](archive/25-reset-day-oracle.md) | Hardest non-urgent questions queued for max-effort runs right after weekly quota resets |
+| 26 | [Run a job only when quota is spare](archive/26-quota-gated-background-runs.md) | A quota-gated background runner that spends only capacity that would otherwise expire |
+
 ## Contribute
 
 Ran it and got a job worth stealing? Open a PR with a new file under `prompts/`, or an
@@ -220,6 +236,7 @@ issue with the prompt, the tool, and a before-and-after table of what you measur
 When adding a prompt or syncing upstream, check for number conflicts in both `prompts/`
 and `archive/`. Preserve published numbers and paths. Mirror the English path under
 `zh-CN/`, update both READMEs and link both editions in one row of the [task index](INDEX.md).
+Run `python3 scripts/check_repo.py` before opening a PR to verify bilingual parity, links, banners, and index completeness.
 
 ## Sources
 

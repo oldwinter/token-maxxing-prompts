@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/10-mutation-test-hardening.md) · [Back to README](../README.md)
+
 # 10. Mutation-guided test hardening
 
 Coverage says a line ran. It does not say a test would fail if the line was wrong.

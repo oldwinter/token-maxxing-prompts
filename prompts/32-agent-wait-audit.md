@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/32-agent-wait-audit.md) · [Back to README](../README.md)
+
 # 32. Find what your agents wait on
 
 > Inspired by: [@theo on X](https://x.com/theo/status/2136193757372686745), from a [thread of prompts](https://x.com/theo/status/2136193752117252340) with about 2,900 bookmarks. Counts from Dec 24, 2026.
