@@ -27,7 +27,7 @@ Boris Cherny's end-of-2026 playbook for how he actually runs Claude Code day to 
 
 **Copy-paste (Ready-to-Run Prompts from the Thread):**
 
-### 1. Outcome-Driven Weekly Maintenance & Optimization Prompts (Verbatim)
+## 1. Outcome-Driven Weekly Maintenance & Optimization Prompts (Verbatim)
 
 ```
 fix the root causes for all our flakies. use the data from ci to find flakes. be exhaustive. do it weekly.
@@ -41,7 +41,7 @@ optimize 90th percentile ci time to be <5 mins, and keep tuning it weekly
 make it so when I click the blue button the page loads in <500ms. keep iterating and testing till you hit that
 ```
 
-### 2. Repo Readiness Setup Prompt (Apply Workflows #4, #5, #8 to Your Repo)
+## 2. Repo Readiness Setup Prompt (Apply Workflows #4, #5, #8 to Your Repo)
 
 ```
 Audit this repository and set up the core foundations for autonomous Claude Code workflows:

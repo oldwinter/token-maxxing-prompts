@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/archive/17-gtm-research.md) · [Back to README](../README.md)
+
 # 17. Go-to-market research
 
 Give distribution the same engineering effort as the product.

@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/31-pre-launch-security-check.md) · [Back to README](../README.md)
+
 # 31. Pre-launch security check
 
 > Inspired by: [@suraj_sharma14 on X](https://x.com/suraj_sharma14/status/2131313038560989213) (7,610 bookmarks). Counts from Dec 23, 2026.

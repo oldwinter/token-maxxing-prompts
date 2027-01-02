@@ -8,11 +8,11 @@
 
 **直接复制粘贴（中文原版）：**
 
-### 1. 双模型独立规划与查漏补缺
+## 1. 双模型独立规划与查漏补缺
 
 让 **Fable 5.2** 和 **GPT-6.3 Astra** 各自针对同一需求独立生成一份实施方案；挑选更强的一份，加上你的评审批注，再把另一份方案喂给它做查漏补缺，合并成最终执行方案。
 
-### 2. Tech Lead 编排委派（开启 1M Context + `/autocompact 300k`）
+## 2. Tech Lead 编排委派（开启 1M Context + `/autocompact 300k`）
 
 在主会话中开启 1M Context Window 并设置 `/autocompact 300k`，让主会话只负责把控全局，具体编码交给 Subagent 并行跑（子任务执行期间可继续往 Tech Lead 会话里排新任务，平顺消耗重置额度）：
 
@@ -20,7 +20,7 @@
 按照方案完整实施，注意你的职责是编排设计和验收，具体执行让 opus subagent 去做
 ```
 
-### 3. 跨会话续接与通用 Handoff 交接
+## 3. 跨会话续接与通用 Handoff 交接
 
 - **Codex**：直接复制原 Session 的 deeplink 粘贴到新会话中接力。
 - **Claude Code（跨会话直接读取历史 Session）**：

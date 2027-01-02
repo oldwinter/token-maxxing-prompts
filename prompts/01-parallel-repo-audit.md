@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/01-parallel-repo-audit.md) · [Back to README](../README.md)
+
 # 1. Parallel read-only repo audit
 
 The single best use of a big token budget: many read-only reviewers, each with its

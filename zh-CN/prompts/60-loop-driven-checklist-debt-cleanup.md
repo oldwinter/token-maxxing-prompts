@@ -14,7 +14,7 @@
 
 **直接复制粘贴：**
 
-### 1. 生产级 `/loop` 断点续跑指令（完整保留自 [@0xSero](https://x.com/0xSero/status/2045762761842397368)）
+## 1. 生产级 `/loop` 断点续跑指令（完整保留自 [@0xSero](https://x.com/0xSero/status/2045762761842397368)）
 
 ```
 /loop 45min please go over checklist.md find the next incomplete task, and see to it being completed, run tests and update the checklist and status with progress
@@ -24,7 +24,7 @@
 /loop 30min continue our compression process based on checklist.md if it errors fix it from latest checkpoint
 ```
 
-### 2. 债务清单建账与 Un-Slop 诊断 Prompt（[@steipete](https://x.com/steipete/status/2063697162748260627) 范式）
+## 2. 债务清单建账与 Un-Slop 诊断 Prompt（[@steipete](https://x.com/steipete/status/2063697162748260627) 范式）
 
 先跑一遍下面这条 Prompt 生成持久化清单（`docs/refactor/checklist.md`），随后即可挂上上面的 `/loop` 无人值守推进：
 

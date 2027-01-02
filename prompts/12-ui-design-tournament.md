@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/12-ui-design-tournament.md) · [Back to README](../README.md)
+
 # 12. UI design tournament
 
 Build many very different versions of one page, judge them side by side, and merge

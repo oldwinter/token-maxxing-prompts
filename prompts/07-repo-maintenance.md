@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/07-repo-maintenance.md) · [Back to README](../README.md)
+
 # 7. Repo maintenance sweep
 
 Triage the backlog you've been ignoring — issues and PRs — and surface the next

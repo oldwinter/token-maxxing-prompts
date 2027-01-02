@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/34-delete-useless-tests.md) · [Back to README](../README.md)
+
 # 34. Delete tests that never catch anything
 
 > Inspired by: [@theo on X](https://x.com/theo/status/2136193767246094538), from a [thread of prompts](https://x.com/theo/status/2136193752117252340) with about 2,900 bookmarks. Counts from Dec 24, 2026.

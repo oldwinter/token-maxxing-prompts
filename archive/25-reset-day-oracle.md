@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/archive/25-reset-day-oracle.md) · [Back to README](../README.md)
+
 # 25. Reset-day oracle
 
 Save your hardest questions for the hour after your weekly limit resets, and

@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/23-api-price-receipt.md) · [Back to README](../README.md)
+
 # 23. Price your month at API rates
 
 Find out what your flat plan would have cost on the metered API, and what you

@@ -12,7 +12,7 @@ Stop hand-prompting coding agents one turn at a time—design durable **loops** 
 
 **Copy-paste:**
 
-### 1. Production `/loop` Checkpoint Commands (Verbatim from [@0xSero](https://x.com/0xSero/status/2045762761842397368))
+## 1. Production `/loop` Checkpoint Commands (Verbatim from [@0xSero](https://x.com/0xSero/status/2045762761842397368))
 
 ```
 /loop 45min please go over checklist.md find the next incomplete task, and see to it being completed, run tests and update the checklist and status with progress
@@ -22,7 +22,7 @@ Stop hand-prompting coding agents one turn at a time—design durable **loops** 
 /loop 30min continue our compression process based on checklist.md if it errors fix it from latest checkpoint
 ```
 
-### 2. Debt-Tracker & Un-Slop Discovery Prompt ([@steipete](https://x.com/steipete/status/2063697162748260627) Pattern)
+## 2. Debt-Tracker & Un-Slop Discovery Prompt ([@steipete](https://x.com/steipete/status/2063697162748260627) Pattern)
 
 Run this once to build the persistent tracker (`docs/refactor/debt-tracker.md` / `checklist.md`), then drive it with `/loop` above:
 
@@ -40,7 +40,7 @@ Break every group into small, independent, verifiable tasks with `- [ ]` checkbo
 **Notes**
 
 - **Why a disk-backed `checklist.md` makes loops unstoppable**: Context compaction, rolling 5-hour quota caps, and transient build errors break long single-session prompts. Externalizing progress into `checklist.md` (or `docs/refactor/*.md`) turns every `/loop` tick into an idempotent state transition: read state → complete next unchecked item → run tests → commit → check box.
-- **Scale proven in the wild**: Using this debt-tracker + loop architecture, Peter Steinberger cleared ~6,000 lint/type issues overnight and ran a 4-day end-to-end self-building loop (`2065650561484267540`).
+- **Scale proven in the wild**: Using this debt-tracker + loop architecture, Peter Steinberger cleared ~6,000 lint/type issues overnight and ran a 4-day end-to-end self-building loop ([`2065650561484267540`](https://x.com/steipete/status/2065650561484267540)).
 - **Choosing the tick interval**: Match `/loop 30min` or `/loop 45min` to your test suite duration and task size—long enough for one bounded unit of work to finish cleanly, short enough that failures self-heal quickly from the latest checkpoint.
 - Compare with [Prompt 8 (Large legacy refactor)](08-large-refactor.md), [Prompt 42 (SLOP AUDIT)](42-slop-audit.md), and [Prompt 44 (Architecture de-entropy `/goal`)](44-architecture-de-entropy-goal.md).
 

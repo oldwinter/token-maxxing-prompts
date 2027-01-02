@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/archive/20-improve-the-machine.md) · [Back to README](../README.md)
+
 # 20. Improve the machine that improves your projects
 
 The meta prompt for a big agent setup: spend the tokens on what makes every later

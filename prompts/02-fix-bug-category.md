@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/02-fix-bug-category.md) · [Back to README](../README.md)
+
 # 2. Fix one bounded category of bugs
 
 Don't say "fix bugs." Pick one category, give it a definition of done and a command

@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/36-ci-checks-from-past-bugs.md) · [Back to README](../README.md)
+
 # 36. Turn your past bugs into CI checks
 
 > Inspired by: [@bcherny on X](https://x.com/bcherny/status/2136639215517786301) (Boris Cherny, who built Claude Code at Anthropic). The post had 342 likes when read on Dec 26, 2026.

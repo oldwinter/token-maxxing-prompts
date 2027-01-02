@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/04-code-archaeology.md) · [Back to README](../README.md)
+
 # 4. Code archaeology
 
 > Related post: [@emanueledpt on X](https://x.com/emanueledpt/status/2111457244311347691) (1,805 bookmarks). Counts from Dec 23, 2026.

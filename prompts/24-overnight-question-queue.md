@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/24-overnight-question-queue.md) · [Back to README](../README.md)
+
 # 24. Overnight question queue
 
 Collect the questions you never had time to dig into, and have them answered

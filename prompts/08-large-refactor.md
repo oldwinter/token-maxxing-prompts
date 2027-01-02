@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/08-large-refactor.md) · [Back to README](../README.md)
+
 # 8. Large legacy refactor
 
 A big token budget is one of the few times a legacy refactor is realistic.

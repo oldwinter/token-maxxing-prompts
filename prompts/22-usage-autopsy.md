@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/22-usage-autopsy.md) · [Back to README](../README.md)
+
 # 22. Usage autopsy: what ate your limit
 
 Find the sessions that burned most of your plan and the habit behind each one,

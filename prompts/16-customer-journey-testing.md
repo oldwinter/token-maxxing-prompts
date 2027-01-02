@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/16-customer-journey-testing.md) · [Back to README](../README.md)
+
 # 16. Customer journey testing
 
 Have browser agents act as real prospects with real goals, and fix where they get stuck.

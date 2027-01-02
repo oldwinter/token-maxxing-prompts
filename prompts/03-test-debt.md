@@ -1,3 +1,5 @@
+> 🌐 [简体中文版](../zh-CN/prompts/03-test-debt.md) · [Back to README](../README.md)
+
 # 3. Test-debt pass
 
 Testing is the ideal token sink: high value, low risk, produces artifacts you keep.

@@ -69,7 +69,7 @@ Prompt 决定做什么，下面这些设置决定 agent 在上面投入多少算
 
 ## 核心原则
 
-只把剩余 tokens 花在能留下**持久产出物（durable artifact）**的工作上：在额度重置之后，它依然以 commit、文档、明确决策或可复用资产的形式存在。
+只把剩余 tokens 花在能留下 **持久产出物（durable artifact）** 的工作上：在额度重置之后，它依然以 commit、文档、明确决策或可复用资产的形式存在。
 
 永远优先 **Outcome Maxxing**，而非单纯的 Token Maxxing。花 50 万 tokens 重新设计五个网站只是 Token Maxxing；把这 50 万 tokens 投入到一套经过验证、能够持续优化五十个网站的方法上，才是 Outcome Maxxing。
 
@@ -131,7 +131,7 @@ Meta prompt 往往会指向某个具体的 repo，而下面这些就是它最常
 
 | # | Prompt | 你将获得 |
 |---|--------|----------|
-| 27 | [审计你的 Agent Harness（仅限 Claude）](zh-CN/prompts/27-claude-harness-audit.md)（[EN](prompts/27-claude-harness-audit.md)） | 排查为旧版 Claude 模型编写的过时变通逻辑，并附带建议 diff |
+| 27 | [审计你的 Agent Harness](zh-CN/prompts/27-claude-harness-audit.md)（[EN](prompts/27-claude-harness-audit.md)） | 排查为旧版 Claude 模型编写的过时变通逻辑，并附带建议 diff |
 
 ## 本仓额外收录 Prompts
 
@@ -207,7 +207,7 @@ Meta prompt 往往会指向某个具体的 repo，而下面这些就是它最常
 
 跑出了值得大家借鉴的好任务？欢迎在 `prompts/` 下新增文件提交 PR，或者开一个 issue 附上你的 prompt、使用的工具以及实测前后的对比数据表。提交的任务必须能够留下持久产出物（durable artifact）。
 
-新增条目或同步上游时，先检查编号是否与 `prompts/` 和 `archive/` 中的条目冲突，保留已发布的编号和路径。中文版在 `zh-CN/` 下沿用相同的目录和文件名。同步更新两份 README，并将两个版本的链接放在[任务索引](INDEX.md)的同一行。
+新增条目或同步上游时，先检查编号是否与 `prompts/` 和 `archive/` 中的条目冲突，保留已发布的编号和路径。中文版在 `zh-CN/` 下沿用相同的目录和文件名。同步更新两份 README，并将两个版本的链接放在[任务索引](INDEX.md)的同一行。提交 PR 前请运行 `python3 scripts/check_repo.py` 校验双语齐套、链接、语言切换横幅与索引完整性。
 
 ## 来源
 
