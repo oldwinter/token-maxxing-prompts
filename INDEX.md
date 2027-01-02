@@ -67,6 +67,7 @@ Each number identifies a file, which may contain several prompts. To switch lang
 | 41 | [Turn recurring agent failures into evals](prompts/41-history-into-evals.md) | [把 Agent 的反复失误转成评测用例](zh-CN/prompts/41-history-into-evals.md) |
 | 52 | [Prevent regressions with types and lint rules](prompts/52-brownfield-bug-guardrails-hillclimb.md) | [用类型和静态检查防止回归](zh-CN/prompts/52-brownfield-bug-guardrails-hillclimb.md) |
 | 56 | [Run automated tests across devices](prompts/56-multi-device-home-agent-test-fleet.md) | [搭建跨设备自动化测试环境](zh-CN/prompts/56-multi-device-home-agent-test-fleet.md) |
+| 76 | [Set up e2e dual-mode verification, a project skill, and Bug Bash](prompts/76-e2e-verification-and-bugbash.md) | [用 e2e 搭建双模式验证、项目级 Skill 与自治 Bug Bash](zh-CN/prompts/76-e2e-verification-and-bugbash.md) |
 
 ## Performance and cost (性能与成本)
 
