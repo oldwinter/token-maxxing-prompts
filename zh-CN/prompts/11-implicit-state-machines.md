@@ -34,7 +34,7 @@
 - 所谓隐式 state machine，就是一段没人明文写下来的生命周期：既没有统一的状态枚举，也没有合法流转表。状态散落在多个文件的各种 flag 和时间戳里，导致系统能走入没人预想过的荒谬组合——比如已经取消订阅的用户依然拥有访问权限。
 - 先跑简短版摸底；当你需要精确的文件行号和按风险排序的清单时，再跑完整版。
 - 审计阶段保持只读。随后在独立 branch 上修复排名前几的问题：收口为一个枚举、一个 `canTransition(from, to)` 校验函数，并为每条流转配一条测试。
-- 想防止以后继续滋生隐式状态机，可以在 `CLAUDE.md` 或 `AGENTS.md` 中加入一条“禁止隐式 state machine”的规则。规则原文见[完整页面](https://github.com/ravsau/god-tier-prompts/blob/main/prompts/01-implicit-state-machines.md#keep-new-ones-out)。
+- 想防止以后继续滋生隐式 state machine，可以在 `CLAUDE.md` 或 `AGENTS.md` 中加入一条“禁止隐式 state machine”的规则。规则原文见[完整页面](https://github.com/ravsau/god-tier-prompts/blob/main/prompts/01-implicit-state-machines.md#keep-new-ones-out)。
 
 **实战报告**
 - Lars Trieloff（Adobe）在 helix-opspile 上运行了这条 prompt。结果显示只有一张表有真正的 status 字段，其余状态全藏在可空时间戳、租约（leases）和内存 flag 里。它揪出的第一个已知缺陷是：重试（Retry）时同一条回复可能会被发送两次。

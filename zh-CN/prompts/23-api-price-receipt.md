@@ -7,7 +7,7 @@
 **直接复制粘贴：**
 
 ```
-根据我本机的会话日志（Claude Code 位于 ~/.claude/projects/*.jsonl），按服务商公开的 API 单价核算我过去 30 天的 agent 用量。
+根据我本机的会话日志（Claude Code 位于 ~/.claude/projects/**/*.jsonl），按服务商公开的 API 单价核算我过去 30 天的 agent 用量。
 
 1. 按模型统计 input、output、cache-write 和 cache-read tokens，并按 message ID 和 request ID 去重。从服务商官方定价页读取当前的每百万 token 单价并注明出处。
 2. 按天、按模型、按项目目录以及按 token 类型汇报等效 API 费用。展示 cache reads 和 subagents 各自占了多大比例。

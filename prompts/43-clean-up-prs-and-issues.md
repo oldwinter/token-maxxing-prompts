@@ -2,7 +2,7 @@
 
 # 43. Clean up stale PRs and issues
 
-> Source: [@theo on X](https://x.com/theo/status/2136193765660610755), from his [thread of prompts](https://x.com/theo/status/2136193752117252340) (Dec 25, 2026).
+> Source: [@theo on X](https://x.com/theo/status/2136193765660610755), from his [thread of prompts](https://x.com/theo/status/2136193752117252340) (Dec 24, 2026).
 
 Review every single open PR and issue at scale (~30 concurrent agents), protect anything touched by a maintainer in the last 7 days, present totals, 20 edge-case examples, and 3 sample comments for approval, then recheck activity and bulk-close with reopenable explanations.
 
@@ -30,6 +30,6 @@ Once I approve, recheck each one for new activity right before closing it. Leave
 
 **Origin**
 
-- [@theo on X](https://x.com/theo/status/2136193765660610755), Dec 25, 2026 — lead-in: *"Clean up useless PRs and issues:"* ([thread](https://x.com/theo/status/2136193752117252340)).
+- [@theo on X](https://x.com/theo/status/2136193765660610755), Dec 24, 2026 — lead-in: *"Clean up useless PRs and issues:"* ([thread](https://x.com/theo/status/2136193752117252340)).
 - Verbatim prompt from Theo's thread (added in this repo).
 - Limit: not yet run and measured by this repo. Open a PR with your result.

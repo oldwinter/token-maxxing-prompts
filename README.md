@@ -1,7 +1,7 @@
 > 🌐 **Language**: **English** | [简体中文 (README.zh-CN.md)](README.zh-CN.md)  
 > 📦 Based on [ravsau/token-maxxing-prompts](https://github.com/ravsau/token-maxxing-prompts), with [additional prompts](#additional-prompts-this-repo) and a Simplified Chinese edition.
 
-# Token Maxxing: the prompt to run before your AI usage resets
+# Token Maxxing: prompts to run before your AI usage resets
 
 **[Browse by task](INDEX.md)** ·
 [Planning](INDEX.md#planning-选题与规划) ·
@@ -16,8 +16,10 @@
 You pay a flat monthly fee for Codex, ChatGPT, Claude Code, Claude, Gemini or Cursor.
 The tokens don't roll over. When a reset lands, the leftover capacity is gone.
 
-**Need ideas?** Paste the [meta prompt](#the-tokenmaxxing-meta-prompt) into the tool
-that holds your context. It suggests what to build with the tokens you are about to lose.
+**Start with the [meta prompt](#the-tokenmaxxing-meta-prompt) below, or pick a
+[ready-made prompt](#ready-made-prompts).** Paste one into Claude Code, Codex, or
+Antigravity (including `/swarm`) so leftover tokens before a reset leave behind durable
+work.
 
 If you use Claude Code or Codex, [sign up on Maven with your email](https://maven.com/cloudyeti/o/38f52c?utm_source=github&utm_content=token-maxxing-prompts) to get a free prompt that scores your repo's setup out of 100 in about 5 minutes, plus a 5-page PDF kit for fixing the weak spots.
 
@@ -91,15 +93,20 @@ fifty websites is outcome maxxing.
 ## Ready-made prompts
 
 The meta prompt often points at a repo. These are the jobs it usually names. Prompts
-1-11, 22-24 and 27-36 cite a published method or the person who ran it, with the limit of
-that evidence. 12, 15 and 16 came from an AI assistant's answer and are not yet tested
-here; a PR with a real source or your results is welcome. Prompts that were too niche
-or overlapped with another one are in [archive/](archive/), so some numbers are skipped.
+1-11, 22-24, 27-36 and 70-75 cite a published method, community workflow, or the person
+who ran it, with the limit of that evidence where applicable (70-75 are synced from
+upstream `#37`–`#42` and renumbered to keep this repo's published `#37`–`#69` paths
+stable; see [Additional Prompts (This Repo)](#additional-prompts-this-repo) for `#37`–`#69`).
+12, 15 and 16 came from an AI assistant's answer and are not yet tested here; a PR with a
+real source or your results is welcome. Prompts that were too niche or overlapped with
+another one are in [archive/](archive/), so some numbers are skipped.
 
 ### Most bookmarked on X
 
-Prompts whose source post has more than 1,000 bookmarks, highest first. Each page links
-the post and its author. Counts were read on Dec 23, 2026.
+Upstream prompts (`#1–#36`) whose source post has more than 1,000 bookmarks, highest
+first (additional prompts `#37–#69` are listed separately
+[below](#additional-prompts-this-repo)). Each page links the post and its author. Counts
+were read on Dec 23, 2026.
 
 | Bookmarks | # | Prompt | Posted by | What you get back |
 |---:|---|--------|-----------|-------------------|
@@ -131,6 +138,12 @@ rounded and was read on Dec 24, 2026.
 | 34 | [Delete tests that never catch anything](prompts/34-delete-useless-tests.md) | A smaller, faster suite with a reason for each deleted test |
 | 35 | [Cut what costs money or makes users wait](prompts/35-cut-costs-and-waits.md) | Small PRs for the ideas that survived a second agent |
 | 36 | [Turn your past bugs into CI checks](prompts/36-ci-checks-from-past-bugs.md) | CI checks proven against the commit before each old fix |
+| 70 | [Audit in rounds until nothing new turns up](prompts/70-audit-in-rounds.md) | Fixed bugs, each with a test, + a report for each area |
+| 71 | [Test whether your skills help](prompts/71-test-your-skills.md) | A keep or remove verdict for each skill, from your own merged PRs |
+| 72 | [Break your agent's tools on purpose](prompts/72-break-your-agents-tools.md) | A repeatable fault test + fixes for false claims of success |
+| 73 | [Roll one upgrade across many repos in parallel](prompts/73-multi-repo-upgrade-wave.md) | Isolated worktree PRs + verifier table across N repos/services |
+| 74 | [Build a feature in TDD waves with a blind verifier](prompts/74-tdd-wave-swarm.md) | Acceptance tests first + blind-verified wave commits |
+| 75 | [Build a flow in parallel with a live browser verifier](prompts/75-fullstack-build-with-browser-verifier.md) | Parallel API/UI/copy build + live desktop/mobile browser QA |
 
 For your site and your agents:
 
@@ -174,9 +187,9 @@ For Claude only:
 | 50 | [Daily Zone-of-Proximal-Development (ZPD) blind-spot prompt](prompts/50-daily-zpd-blind-spot-prompt.md) | [@Khazix0918](https://x.com/Khazix0918/status/2135563695250092493) | Scheduled daily ZPD cognitive-expansion articles tailored to your memory/history with verifiable citations, deduplication, and 3 concrete check questions |
 | 51 | [Read-only production MCP + Web Pro planning to Codex execution](prompts/51-readonly-mcp-pro-planning-to-codex.md) | [@Khazix0918](https://x.com/Khazix0918/status/2100432539563569216) | Quota-arbitrage workflow: minimal-privilege read-only production MCP + GitHub in ChatGPT Pro web for deep planning, then "Add to Codex" to ship verified wins for ~4% weekly quota |
 | 52 | [Brownfield bug-history guardrails hill-climb & 3 Big Asks](prompts/52-brownfield-bug-guardrails-hillclimb.md) | [@bcherny](https://x.com/bcherny/status/2136639215517786301) & [@viviancromwell](https://x.com/viviancromwell/status/2136634784550093103) | Overnight hill-climbing CI guardrails (types/lint rules) covering past breakages + 3 outcome-level maintenance Big Asks |
-| 53 | [Claude Code creator's 12 end-of-2026 workflows](prompts/53-claude-code-2026-twelve-workflows.md) | [@bcherny](https://x.com/bcherny/status/2135821781680509089) | Cloud Projects, auto mode, nested `.claude/skills/verify`, weekly routines, `PRODUCT/DESIGN/SECURITY.md`, hard numerical targets, and outcome-first prompts |
+| 53 | [Claude Code creator's 12 end-of-2026 workflows](prompts/53-claude-code-2026-twelve-workflows.md) | [@bcherny](https://x.com/bcherny/status/2135821781680509089) | Cloud Projects, auto mode, nested `.claude/skills/verify`, weekly routines, `PRODUCT.md` / `DESIGN.md` / `SECURITY.md`, hard numerical targets, and outcome-first prompts |
 | 54 | [Anti-slop taste & design decision log](prompts/54-anti-slop-taste-decision-log.md) | [@trq212](https://x.com/trq212/status/2136923689232855137) | A running list of every unspecified taste/design decision made during implementation plus the alternatives considered |
-| 55 | [6-step agent rules & skills pruning audit with codeword negative control](prompts/55-prune-agent-rules-and-skills-codeword-verify.md) | [@HiTw93](https://x.com/hitw93/status/2136827637171732903) | Approval-first 20–30% context/skills trim, layered routing verified by a fresh agent + codeword negative control, and a permanent size ratchet |
+| 55 | [6-step agent rules & skills pruning audit with codeword negative control](prompts/55-prune-agent-rules-and-skills-codeword-verify.md) | [@HiTw93](https://x.com/HiTw93/status/2136827637171732903) | Approval-first 20–30% context/skills trim, layered routing verified by a fresh agent + codeword negative control, and a permanent size ratchet |
 | 56 | [Multi-device home AI agent test fleet & lockfile unattended CI/QA](prompts/56-multi-device-home-agent-test-fleet.md) | [@HiTw93](https://x.com/HiTw93/status/2122266871827398881) | Dedicated macOS/iOS/Windows/Linux agent lab, text-first `ax tree` + `CGEvent` GUI CLI, self-hosted CI pre-checks, and atomic `noclobber` screen lockfiles |
 | 57 | [`autoresearch`: single-metric overnight autonomous Git experiment loop](prompts/57-autoresearch-single-metric-overnight-loop.md) | [@karpathy](https://x.com/karpathy/status/2030371219518931079) & [@tobi](https://x.com/tobi/status/2030771823151853938) | Two-file (`program.md` + target) overnight Git loop running fixed-budget experiments, keeping strict scalar wins, reverting regressions, and logging `results.tsv` |
 | 58 | [Declarative success criteria & naive-first optimization loop](prompts/58-declarative-success-criteria-naive-first-loop.md) | [@karpathy](https://x.com/karpathy/status/2015883857489522876) | Declarative goal + naive-first correctness oracle + browser/test loop paired with explicit anti-sycophancy and anti-bloat guardrails |
@@ -190,7 +203,7 @@ For Claude only:
 | 66 | [Poteto 4-step non-coding daily automation sequence & social case adoption](prompts/66-poteto-non-coding-four-step-automation.md) | [@poteto](https://github.com/cursor/plugins/tree/main/pstack) via [@double_burger_2](https://x.com/double_burger_2/status/2127323678656618631) | Prompts `#10–#13` + Bonus A: 4-step goal-first daily workflow handoff (reverse interview → lock-execution dump → one-question-at-a-time tacit extraction → script upgrade) + social case adoption |
 | 67 | [Poteto code-as-plan: multi-prototype selection, dual-architecture & bug-preserving migration](prompts/67-poteto-code-as-plan-prototypes-and-safe-migration.md) | [@poteto](https://github.com/cursor/plugins/tree/main/pstack) via [@double_burger_2](https://x.com/double_burger_2/status/2127323678656618631) | Prompts `#14–#16` + Bonus B: `/arena` competing prototypes, `/architect` dual skeletons with 3 iron laws, bug-preserving verifiable migrations, and `/why` + `/how` Git archaeology |
 | 68 | [Poteto 5-tier proof ladder: proof-driven bugfix, evidence-only review & attack the premise](prompts/68-poteto-five-tier-proof-ladder-and-attack-premise.md) | [@poteto](https://github.com/cursor/plugins/tree/main/pstack) via [@double_burger_2](https://x.com/double_burger_2/status/2127323678656618631) | 5-tier evidence ladder + Prompts `#17–#19`: 3-piece bugfix proof package, `/interrogate` & `/blast-radius` runtime-proof-only review, and stop-and-attack-the-premise after two failures |
-| 69 | [Poteto inverted guardrail pyramid: repeat-mistake encoding, comment weeding & anti-slop](prompts/69-poteto-inverted-guardrail-pyramid-and-anti-slop.md) | [@poteto](https://github.com/cursor/plugins/tree/main/pstack) via [@double_burger_2](https://x.com/double_burger_2/status/2127323678656618631) | Inverted effort pyramid + Prompts `#20–#22`: `/correct` repeat-mistake hard checks proven on past bugs, `/no-comments` workaround weeding, and `/unslop` anti-slop + anti-sycophancy clause |
+| 69 | [Poteto inverted guardrail pyramid: repeat-mistake encoding, comment weeding & anti-slop anti-sycophancy](prompts/69-poteto-inverted-guardrail-pyramid-and-anti-slop.md) | [@poteto](https://github.com/cursor/plugins/tree/main/pstack) via [@double_burger_2](https://x.com/double_burger_2/status/2127323678656618631) | Inverted effort pyramid + Prompts `#20–#22`: `/correct` repeat-mistake hard checks proven on past bugs, `/no-comments` workaround weeding, and `/unslop` anti-slop + anti-sycophancy clause |
 
 ## Rules for big and unattended runs
 

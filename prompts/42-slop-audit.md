@@ -2,7 +2,7 @@
 
 # 42. Deep codebase slop audit (SLOP AUDIT)
 
-> Source: [@theo on X](https://x.com/theo/status/2136193762397438207), from his [thread of prompts](https://x.com/theo/status/2136193752117252340) (Dec 25, 2026).
+> Source: [@theo on X](https://x.com/theo/status/2136193762397438207), from his [thread of prompts](https://x.com/theo/status/2136193752117252340) (Dec 24, 2026).
 
 Run an exhaustive, read-only, subagent-powered audit of LLM-generated junk across every source and test file—backed by a web-researched slop catalog, an adversarial second agent defending each finding, and strict line-level deduplication.
 
@@ -27,6 +27,6 @@ Don't change any code yet. Come back with the types of slop, where they are, how
 
 **Origin**
 
-- [@theo on X](https://x.com/theo/status/2136193762397438207), Dec 25, 2026 — lead-in: *"Kill slop in your codebase:"* ([thread](https://x.com/theo/status/2136193752117252340)).
+- [@theo on X](https://x.com/theo/status/2136193762397438207), Dec 24, 2026 — lead-in: *"Kill slop in your codebase:"* ([thread](https://x.com/theo/status/2136193752117252340)).
 - Verbatim prompt from Theo's thread (added in this repo).
 - Limit: not yet run and measured by this repo. Open a PR with your result.

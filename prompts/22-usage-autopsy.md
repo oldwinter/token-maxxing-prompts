@@ -6,7 +6,7 @@ from the logs already on your machine.
 **Copy-paste:**
 
 ```
-Read my local agent session logs (for Claude Code, ~/.claude/projects/*.jsonl)
+Read my local agent session logs (for Claude Code, ~/.claude/projects/**/*.jsonl)
 and find what used up my plan this week.
 
 1. For every assistant message, take the recorded token counts: input, output,

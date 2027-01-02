@@ -1,8 +1,8 @@
 > 🌐 [English Original](../../prompts/41-history-into-evals.md) · [返回中文主页](../../README.zh-CN.md)
 
-# 41. 将历史失败记录转化为 Claude Code Evals
+# 41. 将 Agent 历史失败记录转化为 Evals
 
-> 出处：[X 上的 @theo](https://x.com/theo/status/2136193760891724100)，出自其 [prompts 帖子串](https://x.com/theo/status/2136193752117252340)（2026 年 12 月 25 日，本仓额外收录）。
+> 出处：[X 上的 @theo](https://x.com/theo/status/2136193760891724100)，出自其 [prompts 帖子串](https://x.com/theo/status/2136193752117252340)（2026 年 12 月 24 日，本仓额外收录）。
 
 通读整个设备集群的历史会话日志，提炼反复出现的失败案例，搭建可自由修改 Skills、工具、系统提示词以及 `CLAUDE.md` / `AGENTS.md` 的本地复现环境，先确认失败可稳定复现，再在订阅额度重置前直接并行调用 Claude Code 持续迭代提分。
 
@@ -24,6 +24,6 @@
 
 **出处**
 
-- [X 上的 @theo](https://x.com/theo/status/2136193760891724100)（2026 年 12 月 25 日）——引言：*“Turn your history into evals:”*（[原帖串](https://x.com/theo/status/2136193752117252340)）。
+- [X 上的 @theo](https://x.com/theo/status/2136193760891724100)（2026 年 12 月 24 日）——引言：*“Turn your history into evals:”*（[原帖串](https://x.com/theo/status/2136193752117252340)）。
 - 完整保留自 Theo 帖子串的独立 Prompt（本仓额外收录；此前 [Prompt 15](15-agent-eval-harness.md) 仅借用了“先确认失败可复现”这一条规则）。
 - 局限性：尚未在本 repo 中实测验证，欢迎提交 PR 分享你的实测结果。

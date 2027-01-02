@@ -2,7 +2,7 @@
 
 # 40. 10x Win Hunt (10WH)
 
-> Source: [@theo on X](https://x.com/theo/status/2136193758953976207) (inspired by [@tobi](https://x.com/tobi)), from his [thread of prompts](https://x.com/theo/status/2136193752117252340) (Dec 25, 2026).
+> Source: [@theo on X](https://x.com/theo/status/2136193758953976207) (inspired by [@tobi](https://x.com/tobi)), from his [thread of prompts](https://x.com/theo/status/2136193752117252340) (Dec 24, 2026).
 
 Have a supervising agent spawn a separate Opus thread convinced there is a hidden 10x+ runtime performance win, fan out measurement-first subagents into isolated worktrees under worst-case conditions, file ranked `10WH` PRs, and periodically nudge the thread whenever it stalls.
 
@@ -36,6 +36,6 @@ Periodically check in on the thread (every 1-2 hours) and if it's stalled out, s
 
 **Origin**
 
-- [@theo on X](https://x.com/theo/status/2136193758953976207), Dec 25, 2026 — lead-in: *"Make your codebase faster (inspired by @tobi prompt):"* ([thread](https://x.com/theo/status/2136193752117252340)).
+- [@theo on X](https://x.com/theo/status/2136193758953976207), Dec 24, 2026 — lead-in: *"Make your codebase faster (inspired by @tobi prompt):"* ([thread](https://x.com/theo/status/2136193752117252340)).
 - Verbatim prompt from Theo's thread (added in this repo).
 - Limit: not yet run and measured by this repo. Open a PR with your result.

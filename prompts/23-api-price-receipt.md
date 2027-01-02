@@ -7,7 +7,7 @@ got for it.
 
 ```
 Price my agent usage for the last 30 days at the provider's published API
-rates, from my local session logs (for Claude Code, ~/.claude/projects/*.jsonl).
+rates, from my local session logs (for Claude Code, ~/.claude/projects/**/*.jsonl).
 
 1. Count input, output, cache-write and cache-read tokens per model,
    deduplicated by message ID and request ID. Read the current per-million
